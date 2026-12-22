@@ -1,15 +1,6 @@
 # Static build: every route is prerendered by `nuxt generate`.
+# On Netlify, Nuxt switches to its netlify-static preset, which writes to `dist` (not `.output/public`).
+# Redirects live in public/_redirects: Nuxt adds a catch-all 404 rule there, which would win over any set here.
 [build]
   command = "pnpm generate"
-  publish = ".output/public"
-
-# The Colophon page was removed; send old links home.
-[[redirects]]
-  from = "/colophon"
-  to = "/"
-  status = 301
-
-[[redirects]]
-  from = "/colophon/*"
-  to = "/"
-  status = 301
+  publish = "dist"

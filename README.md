@@ -7,7 +7,7 @@ Hasan Ahmed's portfolio, rebuilt as a Nuxt 4 app.
 ```bash
 pnpm install
 pnpm dev        # http://localhost:3000
-pnpm generate   # static site in .output/public (what Netlify deploys)
+pnpm generate   # static site in .output/public (on Netlify: dist)
 ```
 
 ## Layout
