@@ -76,9 +76,9 @@ export const GUIDED_REGIONS = ['Bandarban', 'Rangamati', 'Sylhet', 'Sunamganj']
 export const CONTENTS_BLURBS: Record<string, string> = {
   '/about/': 'From trail guide to software engineer',
   '/work/': 'Current roles and past projects, with their specs',
-  '/research/': 'One published paper, one being written',
+  '/research/': 'One published paper, one under review',
   '/now/': 'What I am working on this quarter',
-  '/notes/': 'Data fetching in Nuxt 4, and drafts in progress',
+  '/notes/': 'Data fetching in Nuxt 4',
   '/education/': 'MSc at DTU, BSc at IUBAT',
 }
 

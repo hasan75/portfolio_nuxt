@@ -14,7 +14,7 @@ usePageSeo({
 const MARGIN: MarginBlock[] = [
   { key: 'Source', html: 'Live from<br/><em>github.com/hasan75</em>' },
   { key: 'Window', html: 'Last 365 days' },
-  { key: 'Visibility', html: '<span style="color:var(--accent)">●</span> Public GitHub only<br/>Private client work summarised below.' },
+  { key: 'Visibility', html: '<span style="color:var(--accent)">●</span> Public GitHub only<br/>Private client work is not included.' },
   { key: 'See also', cls: 'see-also', html: '<a href="/work/">§ 03 Work</a><br/><a href="/now/">§ 05 Now</a>' },
 ]
 
@@ -33,10 +33,10 @@ const { status, error, profile, commits, repos, heatmap } = useGithubActivity('h
 
       <div class="body">
 
-        <UiSectionHeading label="Appendix — Commits" id="commits-heading" :level="1">Public GitHub activity, fetched live. Private client work summarised, not shown.</UiSectionHeading>
+        <UiSectionHeading label="Appendix — Commits" id="commits-heading" :level="1">Public GitHub activity, fetched live.</UiSectionHeading>
 
         <p class="prose reveal" style="max-width:64ch; margin-bottom:var(--sp-6)">
-          Everything below this paragraph is pulled from <em>github.com/hasan75</em> when the page loads. Nothing is hardcoded. The public profile does not represent most of the hours I worked before this — most of that time was on <em>private repositories</em> at Apple and AccTech AI, and those will never show here. A separate tile below names them so the gap is honest, not hidden.
+          This page loads live from <em>github.com/hasan75</em>. Most of my work for Apple and AccTech AI was in private repositories, so it does not appear here.
         </p>
 
         <CommitsProfileCard :profile="profile" />
@@ -51,8 +51,7 @@ const { status, error, profile, commits, repos, heatmap } = useGithubActivity('h
           <CommitsRepos :status="status" :repos="repos">
             <template #default><div class="private-tile">
               <span class="tag">What's not on this page</span>
-              <em>Most of those weekly commits lived behind NDAs and never reached this profile.</em>
-              Full-time contract work, through August 2026, on internal Nuxt 3 / Nuxt 4 applications, component libraries, payroll systems, and embeddable widgets. <strong>The public graph under-represents the job</strong> — details in <NuxtLink to="/work/" style="color:var(--accent); text-decoration:none; border-bottom: 1px solid var(--accent)">§ 03 Work</NuxtLink>.
+              Contract work on internal Nuxt applications, component libraries, payroll systems and embeddable widgets. See <NuxtLink to="/work/" style="color:var(--accent); text-decoration:none; border-bottom: 1px solid var(--accent)">§ 03 Work</NuxtLink>.
               <div class="clients">
                 <span style="color:var(--fg-tertiary); letter-spacing:var(--tracking-caps); text-transform:uppercase; font-size:10px">Clients (private)</span><br/>
                 <span class="c">Apple</span> &nbsp;·&nbsp; <span class="c">AccTech AI</span> &nbsp;·&nbsp; Softzino Technologies
@@ -62,7 +61,7 @@ const { status, error, profile, commits, repos, heatmap } = useGithubActivity('h
         </div>
 
         <p class="footnote reveal" id="fn-7" style="margin-top: var(--sp-7)">
-          <span class="ref">⁶</span> Data is pulled from GitHub's public REST API and contribution graph at page load. Cached in your browser for 30 minutes to respect rate limits. Anything I don't know, I don't display.
+          <span class="ref">¹</span> Data is pulled from GitHub's public REST API and contribution graph at page load. It is cached in your browser for 30 minutes to respect rate limits.
         </p>
 
       </div>

@@ -3,7 +3,7 @@ import type { SchemaNode } from '~/utils/schema'
 import { mailAbout } from './contact'
 
 export const RESEARCH_MARGIN: MarginBlock[] = [
-  { key: 'Count', html: '2 manuscripts<br/><em>1 published · 1 drafting</em>' },
+  { key: 'Count', html: '2 papers<br/><em>1 published · 1 under review</em>' },
   { key: 'Period', html: '2022 — present' },
   { key: 'Domains', html: 'Computer vision<br/>IoT / embedded systems<br/>Agriculture' },
   { key: 'See also', cls: 'see-also', html: '<a href="/education/">§ 07 Education</a><br/><a href="/about/">§ 02 About</a>' },
@@ -13,14 +13,14 @@ export const RESEARCH_MARGIN: MarginBlock[] = [
 export interface Paper {
   id: string
   num: string
-  status: { label: string; cls: 'pub' | 'draft' }
+  status: { label: string; cls: 'pub' | 'review' }
   title: string
   /** Co-authors after "H. Ahmed", inline text. */
   authors: string
   venueAccent: string
   venue: string
-  /** Draft-status callout, inline HTML after the tag. */
-  draftNote?: string
+  /** Status callout for a paper that is not out yet, inline HTML after the tag. */
+  statusNote?: string
   abstract: string
   keywords: string[]
   methodTitle: string
@@ -37,7 +37,7 @@ export const PAPERS: Paper[] = [
     authors: ' · M. A. Hossain · I. Hossain · S. S. Akhi · I. J. Lima',
     venueAccent: 'IJEECS',
     venue: ' · Indonesian Journal of Electrical Engineering and Computer Science · Vol. 28, No. 3 · pp. 1676–1683 · December 2022',
-    abstract: 'Plant disease identification at the leaf stage is a well-bounded problem with outsized consequences for smallholder agriculture. We train a convolutional neural network on the <em>PlantVillage</em> dataset — <span class="accent">55,306 images across 39 classes</span> — using a custom architecture in Keras, augmented with standard geometric transforms. The resulting model reaches 98.7% validation accuracy after 40 epochs, with the confusion matrix concentrated along the diagonal and remaining errors clustered around visually proximate classes. We document the full pipeline — preprocessing, augmentation strategy, architecture, and hyperparameters — so that the work is reproducible on a commodity GPU.',
+    abstract: 'We train a convolutional neural network to recognise plant diseases from photos of leaves, using the <em>PlantVillage</em> dataset (<span class="accent">55,306 images across 39 classes</span>) and a custom architecture in Keras. The resulting model reaches 98.7% validation accuracy after 40 epochs, and most remaining errors are between diseases that look alike. We document preprocessing, augmentation, architecture and hyperparameters so the work can be reproduced on a commodity GPU.',
     keywords: ['CNN', 'Plant Disease', 'PlantVillage', 'Keras · TensorFlow', 'Classification', 'Agriculture'],
     methodTitle: 'Methodology',
     method: [
@@ -57,13 +57,13 @@ export const PAPERS: Paper[] = [
   {
     id: 'p-04-2',
     num: '04.2',
-    status: { label: 'Drafting · Unpublished', cls: 'draft' },
+    status: { label: 'Under review', cls: 'review' },
     title: 'Design and implementation of a smart soil-quality monitoring system for agricultural fields, using IoT.',
-    authors: ' · collaborators to be confirmed at submission',
+    authors: ' · and co-authors',
     venueAccent: 'Manuscript',
-    venue: ' · target venue TBD · Bangladesh, 2022 — drafting',
-    draftNote: '<em>Working system, unpublished manuscript.</em> The hardware is built and the dataset collected; the paper itself is waiting for a month of writing time. Target: submit to an IoT or smart-agriculture conference once the write-up is complete.',
-    abstract: 'Soil is the most consequential variable in small-scale cultivation, and the one smallholder farmers have the least instrumentation for. We describe an <em>IoT-based soil-quality measurement and smart-agriculture analysis system</em> that samples soil parameters — <span class="accent">temperature, humidity, moisture, nitrogen, and rainfall</span> — through a cluster of low-cost sensors wired to an Arduino Nano and a Node MCU ESP8266, with data relayed upstream for analysis. The system provides an instant read of soil-element values to support the central decision in cultivation: whether a given parcel is eligible for a given crop this season. A smart monitoring system can produce that read; the instrument array here demonstrates it using a DHT11 sensor, a YL-69 soil-moisture probe, a 5V relay, and a rainfall-humidity sensor. Collected datasets are used to analyse soil fertility, surface crop weaknesses, and recommend which plants suit a given soil type. The contribution is the <em>parameter set</em> chosen for multi-sensor analysis and the practical arrangement that makes it deployable in the field.',
+    venue: ' · submitted to a journal',
+    statusNote: 'The system is built, the data is collected, and the paper is under review at a journal.',
+    abstract: 'Smallholder farmers rarely have instruments for measuring their soil. We built a low-cost sensor system on an Arduino Nano and a Node MCU ESP8266 that samples <span class="accent">temperature, humidity, moisture, nitrogen and rainfall</span> in the field and sends the readings on for analysis. The collected data is used to judge soil fertility and to recommend which crops suit a given parcel this season.',
     keywords: ['Cultivation', 'Soil Quality', 'Temp · Humidity', 'IoT', 'Nitrogen Detection'],
     methodTitle: 'Apparatus',
     method: [
@@ -72,17 +72,15 @@ export const PAPERS: Paper[] = [
       { dt: 'Relay', dd: '5V relay module' },
       { dt: 'Measured', dd: 'Temperature · Humidity<br/>Soil moisture · Nitrogen<br/>Rainfall' },
       { dt: 'Output', dd: 'Crop-suitability decision<br/><span class="muted">per-parcel, per-season</span>' },
-      { dt: 'Status', dd: '<span class="accent">Built · collecting data</span>' },
+      { dt: 'Status', dd: '<span class="accent">Built · data collected</span>' },
     ],
     actions: [
-      { label: 'Read paper (PDF)' },
-      { label: 'DOI' },
-      { label: 'Request early draft', href: mailAbout('Early draft: IoT soil-quality monitoring') },
+      { label: 'Ask about this paper', href: mailAbout('Paper: IoT soil-quality monitoring') },
     ],
   },
 ]
 
-/** schema.org entry for the published paper (04.1). The draft is left out until it is published. */
+/** schema.org entry for the published paper (04.1). The paper under review is left out until it is published. */
 export const publishedPaperSchema = (site: string): SchemaNode[] => [{
   '@type': 'ScholarlyArticle',
   '@id': `${site}/research/#p-04-1`,

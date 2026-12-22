@@ -7,7 +7,7 @@ import { LEDGER } from '~/data/home'
     <div class="ch__wrap">
       <div class="work__intro reveal-group">
         <div class="ch-head" data-sc-act="flow"><h2 class="ch-title wipe-title" data-sc-reveal="left" data-sc-reveal-at="0.03 0.24"><span class="ch-num">III</span>The work</h2></div>
-        <p class="lead">What I am working on now, then a few of roughly twenty-two shipped projects, chosen for signal. The Apple work is under NDA, so its specs are honest and its screenshots are absent.</p>
+        <p class="lead">What I am working on now, then a few past projects. The Apple work is under NDA, so there are no screenshots.</p>
       </div>
 
       <div v-for="e in LEDGER" :key="e.name" class="entry-act" data-sc-act="flow"><article class="entry reveal reveal--from-above">

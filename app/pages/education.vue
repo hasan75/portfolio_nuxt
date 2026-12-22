@@ -84,7 +84,7 @@ const statValue = (s: EduStat) =>
         </div>
 
         <p class="footnote reveal" id="fn-8" style="margin-top: var(--sp-7)">
-          <span class="ref">⁷</span> All figures above reflect the official transcript and board certificates. CGPA on a 4.00 scale at IUBAT; board GPAs on a 5.00 scale for SSC / HSC under the Bangladesh National Curriculum &amp; Textbook Board.
+          <span class="ref">¹</span> All figures above reflect the official transcript and board certificates. CGPA on a 4.00 scale at IUBAT; board GPAs on a 5.00 scale for SSC / HSC under the Bangladesh National Curriculum &amp; Textbook Board.
         </p>
 
       </div>

@@ -99,29 +99,6 @@
   line-height: 1.5;
 }
 
-/* Pull-quote style treatment inside duality block */
-:where(body.p-about) .duality-quote {
-  margin-top: var(--sp-5);
-  padding-left: var(--sp-5);
-  border-left: 2px solid var(--accent);
-  font-family: var(--font-serif);
-  font-size: 22px;
-  font-style: italic;
-  color: var(--fg-primary);
-  max-width: 48ch;
-  line-height: 1.35;
-}
-:where(body.p-about) .duality-quote .attr {
-  display: block;
-  margin-top: var(--sp-3);
-  font-style: normal;
-  font-family: var(--font-mono);
-  font-size: var(--fs-mono-s);
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
-  color: var(--fg-tertiary);
-}
-
 /* Mobile — sub-blocks stack, table becomes label/value cards */
 @media (max-width: 880px) {
   :where(body.p-about) .subblock {

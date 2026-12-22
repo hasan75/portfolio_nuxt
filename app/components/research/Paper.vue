@@ -26,9 +26,9 @@ const keywordsHtml = computed(() =>
       <span class="accent">{{ paper.venueAccent }}</span>{{ paper.venue }}
     </div>
 
-    <div v-if="paper.draftNote" class="draft-callout" aria-label="Draft status">
+    <div v-if="paper.statusNote" class="status-callout" aria-label="Paper status">
       <span class="tag">Status</span>
-      <span v-html="paper.draftNote" />
+      <span v-html="paper.statusNote" />
     </div>
 
     <div class="paper-body reveal-group">

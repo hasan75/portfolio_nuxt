@@ -68,7 +68,7 @@ export interface Honour { medal: string; title: string; meta: string; year: stri
 export const HONOURS: Honour[] = [
   { medal: '◉ Enrolled', title: 'Admitted to the <em>MSc in Computer Science &amp; Engineering</em> programme at DTU — currently in progress.', meta: 'DTU &nbsp;·&nbsp; Technical University of Denmark &nbsp;·&nbsp; Sep 2026 – Sep 2028 (expected)', year: '2026 –' },
   { medal: '● Thesis', title: '<em>Detection and classification of plant diseases in leaves through machine learning</em> &nbsp;—&nbsp; final-year undergraduate thesis, defended at IUBAT.', meta: 'IUBAT &nbsp;·&nbsp; Department of CSE &nbsp;·&nbsp; supervised project', year: '2022' },
-  { medal: '◉ CGPA 3.86', title: 'Graduated with a final <em>CGPA of 3.86 / 4.00</em> across <strong>146 credits</strong> — sustained academic performance over four years.', meta: 'IUBAT &nbsp;·&nbsp; Bachelor of CSE &nbsp;·&nbsp; 2018 – 2022', year: '2018 – 22' },
+  { medal: '◉ Graduated', title: '<em>Bachelor of Computer Science &amp; Engineering</em>, completed in four years.', meta: 'IUBAT &nbsp;·&nbsp; Dhaka, Bangladesh', year: '2018 – 22' },
   { medal: '● Scholarship', title: '<em>General scholarship</em> &nbsp;—&nbsp; awarded on HSC board result: GPA <strong>5.00 / 5.00</strong>.', meta: 'Abdul Kadir Mollah City College &nbsp;·&nbsp; Higher Secondary Certificate', year: '2016' },
   { medal: '● Scholarship', title: '<em>General scholarship</em> &nbsp;—&nbsp; awarded on SSC board result: GPA <strong>5.00 / 5.00</strong>.', meta: 'Janata Adarsha Bidyapith &nbsp;·&nbsp; Secondary School Certificate', year: '2014' },
 ]
@@ -88,7 +88,7 @@ export const FIELDS_OF_STUDY: string[] = [
 export const CREDENTIALS: [code: string, value: string][] = [
   ['Credits', '146 completed'],
   ['EQF level', 'Level 6 &nbsp;·&nbsp; bachelor\'s-equivalent'],
-  ['Final grade', '3.86 / 4.00'],
+  ['Institution', 'IUBAT, Dhaka'],
   ['Duration', '05 Apr 2018 – 01 May 2022'],
 ]
 
@@ -98,7 +98,7 @@ export interface TimelineItem { year: string; title: string; inst: string; prima
 
 export const TIMELINE: TimelineItem[] = [
   { primary: true, year: '<span class="accent">●</span> &nbsp; Sep 2026 – Sep 2028 <em style="font-style: italic; color: var(--fg-secondary)">(expected)</em>', title: 'Enrolled &nbsp;—&nbsp; <em>MSc in Computer Science &amp; Engineering</em>', inst: `DTU, Kongens Lyngby ${DOT} in progress` },
-  { year: '01 May 2022', title: 'Conferred &nbsp;—&nbsp; <em>Bachelor of Computer Science &amp; Engineering</em>', inst: `IUBAT, Dhaka ${DOT} Final CGPA 3.86 / 4.00 ${DOT} 146 credits` },
+  { year: '01 May 2022', title: 'Conferred &nbsp;—&nbsp; <em>Bachelor of Computer Science &amp; Engineering</em>', inst: `IUBAT, Dhaka ${DOT} 146 credits` },
   { year: '2022', title: 'Final-year thesis defended', inst: 'Topic: <em>Detection and classification of plant diseases in leaves through machine learning</em>' },
   { year: '05 Apr 2018', title: 'Enrolled &nbsp;—&nbsp; IUBAT, Bachelor of CSE', inst: `International University of Business, Agriculture &amp; Technology ${DOT} Dhaka` },
   { year: '2016 &nbsp;·&nbsp; <span class="accent">GPA 5.00 / 5.00</span>', title: 'Higher Secondary Certificate &nbsp;—&nbsp; <em>general scholarship</em>', inst: `Abdul Kadir Mollah City College ${DOT} Narayanganj, Bangladesh` },

@@ -5,8 +5,6 @@
 /* Masthead-style table of contents header */
 :where(body.p-notes) .toc-head {
   display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: end;
   gap: var(--sp-5);
   padding-bottom: var(--sp-4);
   border-bottom: 2px solid var(--rule-strong);
@@ -30,107 +28,6 @@
   font-variation-settings: "opsz" 56;
 }
 :where(body.p-notes) .toc-head .title-block .t em { font-style: italic; color: var(--fg-secondary); }
-
-:where(body.p-notes) .toc-head .counts {
-  font-family: var(--font-mono);
-  font-size: var(--fs-mono-m);
-  color: var(--fg-secondary);
-  text-align: right;
-  letter-spacing: var(--tracking-mono);
-  line-height: 1.6;
-}
-:where(body.p-notes) .toc-head .counts .n { color: var(--accent); font-variant-numeric: tabular-nums; }
-:where(body.p-notes) .toc-head .counts .lbl { color: var(--fg-tertiary); letter-spacing: var(--tracking-caps); text-transform: uppercase; font-size: 10px; }
-
-/* Controls: search + tag filter */
-:where(body.p-notes) .controls {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: var(--sp-5);
-  align-items: center;
-  padding: var(--sp-4) 0;
-  margin-bottom: var(--sp-5);
-  border-bottom: 1px solid var(--rule-default);
-}
-:where(body.p-notes) .search-wrap {
-  position: relative;
-  max-width: 440px;
-}
-:where(body.p-notes) .search-wrap .icon {
-  position: absolute;
-  left: 0;
-  top: 50%;
-  transform: translateY(-50%);
-  font-family: var(--font-mono);
-  font-size: var(--fs-mono-s);
-  letter-spacing: var(--tracking-caps);
-  color: var(--fg-tertiary);
-  text-transform: uppercase;
-  pointer-events: none;
-}
-:where(body.p-notes) .search {
-  width: 100%;
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid var(--rule-strong);
-  color: var(--fg-primary);
-  font-family: var(--font-serif);
-  font-size: 22px;
-  line-height: 1.2;
-  padding: var(--sp-3) 0 var(--sp-3) 52px;
-  font-variation-settings: "opsz" 22;
-  outline: none;
-  transition: border-color var(--dur-default) var(--ease-out-quart);
-}
-:where(body.p-notes) .search::placeholder { color: var(--fg-tertiary); font-style: italic; }
-:where(body.p-notes) .search:focus { border-color: var(--accent); }
-:where(body.p-notes) .search-hint {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
-  color: var(--fg-tertiary);
-  margin-top: var(--sp-2);
-}
-:where(body.p-notes) .search-hint kbd {
-  display: inline-block;
-  border: 1px solid var(--rule-default);
-  padding: 1px 5px;
-  color: var(--fg-secondary);
-  background: var(--bg-inset);
-  font-family: var(--font-mono);
-  font-size: 10px;
-  border-radius: 2px;
-  margin: 0 2px;
-}
-
-:where(body.p-notes) .tag-filter {
-  display: flex;
-  gap: var(--sp-2);
-  flex-wrap: wrap;
-  justify-content: flex-end;
-}
-:where(body.p-notes) .tag-pill {
-  font-family: var(--font-mono);
-  font-size: var(--fs-mono-s);
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
-  color: var(--fg-secondary);
-  background: transparent;
-  border: 1px solid var(--rule-default);
-  padding: 6px 10px;
-  cursor: pointer;
-  transition: all var(--dur-default) var(--ease-out-quart);
-  font-variant-numeric: tabular-nums;
-}
-:where(body.p-notes) .tag-pill:hover { border-color: var(--accent); color: var(--fg-primary); }
-:where(body.p-notes) .tag-pill .cnt { color: var(--fg-tertiary); margin-left: var(--sp-2); }
-:where(body.p-notes) .tag-pill[aria-pressed="true"] {
-  background: var(--accent);
-  color: var(--fg-inverse);
-  border-color: var(--accent);
-}
-:where(body.p-notes) .tag-pill[aria-pressed="true"] .cnt { color: var(--fg-inverse); opacity: 0.7; }
 
 /* Entry list — newspaper index treatment */
 :where(body.p-notes) .entries {
@@ -160,9 +57,6 @@
   margin-left: calc(-1 * var(--sp-3));
   margin-right: calc(-1 * var(--sp-3));
 }
-:where(body.p-notes) .note-entry.hidden { display: none; }
-:where(body.p-notes) .note-entry.draft { opacity: 0.55; }
-
 :where(body.p-notes) .note-entry .num {
   font-family: var(--font-mono);
   font-size: var(--fs-mono-m);
@@ -190,18 +84,6 @@
 }
 :where(body.p-notes) .note-entry h2 em { font-style: italic; color: var(--fg-secondary); }
 :where(body.p-notes) .note-entry:hover h2 { color: var(--accent); }
-:where(body.p-notes) .note-entry h2 .draft-mark {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: var(--tracking-caps);
-  color: var(--accent);
-  border: 1px solid var(--accent);
-  padding: 1px 5px;
-  margin-left: var(--sp-3);
-  vertical-align: middle;
-  font-style: normal;
-}
 :where(body.p-notes) .note-entry .deck {
   font-family: var(--font-serif);
   font-size: var(--fs-body-m);
@@ -268,48 +150,34 @@
   opacity: 0;
   transition: all var(--dur-default) var(--ease-out-expo);
 }
-:where(body.p-notes) .note-entry:not(.draft):hover::after {
+:where(body.p-notes) .note-entry:hover::after {
   opacity: 1;
   right: -12px;
 }
 
-/* Empty state */
-:where(body.p-notes) .no-results {
-  padding: var(--sp-8) 0;
-  text-align: center;
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: var(--fs-body-l);
-  color: var(--fg-tertiary);
-  display: none;
-}
-:where(body.p-notes) .no-results.show { display: block; }
-:where(body.p-notes) .no-results .cmd {
-  font-family: var(--font-mono);
-  font-style: normal;
-  color: var(--accent);
-  letter-spacing: var(--tracking-mono);
-}
-
-/* Result count */
-:where(body.p-notes) .result-count {
+/* Titles of notes still being written */
+:where(body.p-notes) .drafts { margin-top: var(--sp-8); }
+:where(body.p-notes) .drafts h2 {
   font-family: var(--font-mono);
   font-size: var(--fs-mono-s);
+  font-weight: var(--fw-regular);
   letter-spacing: var(--tracking-caps);
   text-transform: uppercase;
   color: var(--fg-tertiary);
-  padding: var(--sp-3) 0;
-  text-align: right;
-  font-variant-numeric: tabular-nums;
+  margin-bottom: var(--sp-3);
 }
-:where(body.p-notes) .result-count .n { color: var(--accent); }
+:where(body.p-notes) .drafts ul { list-style: none; padding: 0; margin: 0; }
+:where(body.p-notes) .drafts li {
+  font-family: var(--font-serif);
+  font-size: var(--fs-body-m);
+  line-height: 1.5;
+  color: var(--fg-secondary);
+  padding: var(--sp-2) 0;
+  border-top: 1px solid var(--rule-faint);
+}
 
 @media (max-width: 880px) {
-  :where(body.p-notes) .toc-head { grid-template-columns: 1fr; }
-  :where(body.p-notes) .toc-head .counts { text-align: left; }
   :where(body.p-notes) .toc-head .title-block .t { font-size: 36px; }
-  :where(body.p-notes) .controls { grid-template-columns: 1fr; }
-  :where(body.p-notes) .tag-filter { justify-content: flex-start; }
   :where(body.p-notes) .note-entry {
     grid-template-columns: 36px 1fr;
     gap: var(--sp-3);

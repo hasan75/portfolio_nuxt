@@ -30,8 +30,8 @@
 }
 :where(body.p-research) .paper-head .status.pub { color: var(--fg-primary); }
 :where(body.p-research) .paper-head .status.pub::before { content: "●"; color: var(--accent); margin-right: 4px; font-size: 0.8em; }
-:where(body.p-research) .paper-head .status.draft { color: var(--accent); }
-:where(body.p-research) .paper-head .status.draft::before { content: "○"; margin-right: 4px; font-size: 0.8em; }
+:where(body.p-research) .paper-head .status.review { color: var(--accent); }
+:where(body.p-research) .paper-head .status.review::before { content: "○"; margin-right: 4px; font-size: 0.8em; }
 
 :where(body.p-research) .paper-title {
   font-family: var(--font-serif);
@@ -273,8 +273,8 @@
 :where(body.p-research) .bibtex.open { display: block; }
 :where(body.p-research) .bibtex .k { color: var(--accent); }
 
-/* Draft callout — for the second paper */
-:where(body.p-research) .draft-callout {
+/* Status callout — for the second paper */
+:where(body.p-research) .status-callout {
   margin-top: var(--sp-5);
   padding: var(--sp-4) var(--sp-5);
   background: var(--bg-inset);
@@ -286,8 +286,9 @@
   letter-spacing: var(--tracking-mono);
   line-height: 1.6;
   max-width: 62ch;
+  margin-bottom: var(--sp-5);
 }
-:where(body.p-research) .draft-callout .tag {
+:where(body.p-research) .status-callout .tag {
   display: inline-block;
   color: var(--accent);
   letter-spacing: var(--tracking-caps);
@@ -295,7 +296,7 @@
   margin-right: var(--sp-3);
   font-size: var(--fs-mono-s);
 }
-:where(body.p-research) .draft-callout em { font-style: italic; font-family: var(--font-serif); color: var(--fg-primary); font-size: 15px; }
+:where(body.p-research) .status-callout em { font-style: italic; font-family: var(--font-serif); color: var(--fg-primary); font-size: 15px; }
 
 /* IoT system hardware sketch */
 :where(body.p-research) .iot-diagram {
@@ -312,21 +313,6 @@
 }
 :where(body.p-research) .iot-diagram .hi { color: var(--accent); }
 :where(body.p-research) .iot-diagram .node { color: var(--fg-primary); }
-
-/* Fig. 4.1 draws itself: a wipe over both curves (the loss curve is dashed, so it cannot use a
-   dash offset) with a marker at its edge. Scoped so print, no JS and reduced motion get it finished. */
-@media screen and (prefers-reduced-motion: no-preference) {
-  :where(body.p-research) .curve-plot { --draw: calc(var(--dur-extended) * 2.5) var(--ease-in-out-draw) 250ms backwards; }
-  .js :where(body.p-research) .curve-plot:not(.drawn) .curves { visibility: hidden; }
-  :where(body.p-research) .curve-plot.drawn .curves { animation: curve-wipe--p-research var(--draw); }
-  :where(body.p-research) .curve-plot.drawn .playhead {
-    animation: curve-sweep--p-research var(--draw), curve-fade--p-research calc(var(--dur-extended) * 2.5) linear 250ms;
-  }
-}
-@keyframes curve-wipe--p-research { from { clip-path: inset(-4px 100% -4px 0); } to { clip-path: inset(-4px 0 -4px 0); } }
-/* 580 = the plot's width in viewBox units */
-@keyframes curve-sweep--p-research { to { transform: translateX(580px); } }
-@keyframes curve-fade--p-research { 0%, 80% { opacity: 0.7; } 100% { opacity: 0; } }
 
 @media (max-width: 880px) {
   :where(body.p-research) .paper-head { grid-template-columns: auto 1fr; }

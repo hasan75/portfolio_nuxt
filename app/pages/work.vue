@@ -25,10 +25,10 @@ useReveal(root)
 
       <div class="body">
 
-        <UiSectionHeading label="03 — Selected Work" id="s03-heading" :level="1">A short inventory of things that shipped, with honest specs.</UiSectionHeading>
+        <UiSectionHeading label="03 — Selected Work" id="s03-heading" :level="1">Things I have built, with their specs.</UiSectionHeading>
 
         <p class="prose work-intro reveal">
-          No cards, no screenshots, no hero shots. The current role comes first; past projects follow in reverse-chronological order with a terse description, a specifications block, and — where contract allows — a link to the source. Entries marked <span style="color:var(--accent); font-family: var(--font-mono); font-size: 0.9em; letter-spacing: var(--tracking-caps); text-transform: uppercase;">Contract / Private</span> are production work under confidentiality; the description documents what can be said publicly.
+          Current work comes first, then past projects. Projects marked <span style="color:var(--accent); font-family: var(--font-mono); font-size: 0.9em; letter-spacing: var(--tracking-caps); text-transform: uppercase;">Contract / Private</span> are confidential, so I describe only what I can share.
         </p>
 
         <WorkEntry v-for="e in WORK_ENTRIES" :key="e.num" :entry="e" />

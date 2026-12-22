@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { NOW_BOOKS, NOW_FOCUS, NOW_MARGIN, NOW_SIDE, NOW_STATUS, NOW_TOOLS } from '~/data/now'
+import { NOW_BOOKS, NOW_FOCUS, NOW_MARGIN, NOW_SIDE, NOW_STATUS } from '~/data/now'
 
 definePageMeta({ section: '05 — Now' })
 useHead({ bodyAttrs: { class: 'p-now' } })
@@ -24,9 +24,7 @@ useReveal(root)
 
       <div class="body">
 
-        <UiSectionHeading label="05 — Now" id="s05-heading" :level="1">What I'm working on this quarter — mostly coursework at DTU now. Revised every few months.</UiSectionHeading>
-
-        <NowWorldClocks />
+        <UiSectionHeading label="05 — Now" id="s05-heading" :level="1">What I'm working on this quarter.</UiSectionHeading>
 
         <div class="status-panel reveal-group" aria-label="Current status">
           <div v-for="s in NOW_STATUS" :key="s.label" class="status-cell">
@@ -36,18 +34,18 @@ useReveal(root)
           </div>
         </div>
 
-        <NowBlock id="h-focus" num="05.1" tag="Focus" intro="What I'm actually <em>spending hours on.</em> If something isn't on this list, I'm not working on it — regardless of what an older page might say.">
-          <template #heading>Two threads this term: the MSc and its research project first, and part-time work at AccTech AI.</template>
+        <NowBlock id="h-focus" num="05.1" tag="Focus" intro="Where most of my time goes.">
+          <template #heading>The MSc and its research project first, then part-time work at AccTech AI.</template>
           <NowItems :items="NOW_FOCUS" />
         </NowBlock>
 
-        <NowBlock id="h-side" num="05.2" tag="Side" intro="Light-touch only. The MSc and AccTech AI come first this term.">
-          <template #heading>Smaller things, kept light while coursework is the priority.</template>
+        <NowBlock id="h-side" num="05.2" tag="Side" intro="I work on these when there is time.">
+          <template #heading>Smaller projects.</template>
           <NowItems :items="NOW_SIDE" />
         </NowBlock>
 
-        <NowBlock id="h-reading" num="05.3" tag="Reading" intro="Off the screen, the current reading is political and historical. Titles below are in Bangla; transliterated for the page.">
-          <template #heading>Bangladesh — <em>1971 and what came after.</em></template>
+        <NowBlock id="h-reading" num="05.3" tag="Reading" intro="Political history, mostly. The books are in Bangla, so the titles are transliterated.">
+          <template #heading>Bangladesh: <em>1971 and what came after.</em></template>
           <div class="books reveal-group">
             <div v-for="b in NOW_BOOKS" :key="b.num" class="book">
               <span class="num">{{ b.num }}</span>
@@ -60,25 +58,8 @@ useReveal(root)
           </div>
         </NowBlock>
 
-        <NowBlock id="h-tools" num="05.4" tag="Workbench" intro="Not an inventory — a shortlist. Anything not here either gets swapped around too often to list, or isn't load-bearing.">
-          <template #heading>The short list of tools that actually get used every day.</template>
-          <div class="toolkit reveal-group">
-            <div v-for="t in NOW_TOOLS" :key="t.k" class="tool">
-              <div class="k">{{ t.k }}</div>
-              <div class="v">{{ t.v }}</div>
-              <div class="why">{{ t.why }}</div>
-            </div>
-          </div>
-        </NowBlock>
-
-        <div class="revision-note reveal">
-          <span class="tag">Note</span>
-          <em>This page drifts.</em>
-          <span>Refreshed every few months. If the date at the top is stale, the work below probably is too — ask before assuming.</span>
-        </div>
-
         <p class="footnote reveal" id="fn-5">
-          <span class="ref">⁴</span> Convention borrowed from <em>nownownow.com</em> and Derek Sivers' <em>/now</em> page. The value of the format is its honesty: a public page that has to be accurate, or taken down.
+          <span class="ref">¹</span> The idea of a <em>/now</em> page comes from Derek Sivers. See <em>nownownow.com</em>.
         </p>
 
       </div>

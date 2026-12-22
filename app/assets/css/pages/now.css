@@ -2,61 +2,6 @@
 
 /* ─── § 05 — NOW ─── */
 
-/* Clock strip */
-:where(body.p-now) .clock-strip {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border-top: 1px solid var(--rule-strong);
-  border-bottom: 1px solid var(--rule-strong);
-  margin-bottom: var(--sp-8);
-  background: var(--bg-inset);
-  font-family: var(--font-mono);
-}
-:where(body.p-now) .clock {
-  padding: var(--sp-4) var(--sp-5);
-  border-right: 1px dashed var(--rule-default);
-  display: grid;
-  grid-template-rows: auto auto;
-  gap: 4px;
-}
-:where(body.p-now) .clock:last-child { border-right: 0; }
-:where(body.p-now) .clock.local { background: var(--bg-elevated); position: relative; }
-:where(body.p-now) .clock.local::after {
-  content: "";
-  position: absolute;
-  left: 0; right: 0; bottom: -1px;
-  height: 2px; background: var(--accent);
-}
-:where(body.p-now) .clock .city {
-  font-size: var(--fs-mono-s);
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
-  color: var(--fg-tertiary);
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-}
-:where(body.p-now) .clock.local .city { color: var(--accent); }
-:where(body.p-now) .clock .city .tz { color: var(--fg-tertiary); font-size: 10px; }
-:where(body.p-now) .clock .time {
-  font-size: 28px;
-  font-weight: var(--fw-regular);
-  color: var(--fg-primary);
-  letter-spacing: 0.01em;
-  font-variant-numeric: tabular-nums;
-  display: flex;
-  align-items: baseline;
-  gap: var(--sp-2);
-}
-:where(body.p-now) .clock .time .sec { color: var(--fg-tertiary); font-size: 16px; }
-:where(body.p-now) .clock .time .meridiem { color: var(--fg-secondary); font-size: 11px; letter-spacing: var(--tracking-caps); }
-:where(body.p-now) .clock .date {
-  font-size: 10px;
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
-  color: var(--fg-secondary);
-}
-
 /* Status panel */
 :where(body.p-now) .status-panel {
   display: grid;
@@ -238,75 +183,13 @@
 }
 :where(body.p-now) .book .status.reading { color: var(--accent); }
 
-/* Toolkit row */
-:where(body.p-now) .toolkit {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--sp-4);
-  margin-top: var(--sp-2);
-}
-:where(body.p-now) .tool {
-  padding: var(--sp-4);
-  border: 1px solid var(--rule-default);
-  background: var(--bg-inset);
-  font-family: var(--font-mono);
-}
-:where(body.p-now) .tool .k {
-  font-size: var(--fs-mono-s);
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
-  color: var(--fg-tertiary);
-  margin-bottom: var(--sp-2);
-}
-:where(body.p-now) .tool .v {
-  font-size: var(--fs-body-m);
-  color: var(--fg-primary);
-  letter-spacing: var(--tracking-mono);
-  font-weight: var(--fw-medium);
-  margin-bottom: 2px;
-}
-:where(body.p-now) .tool .why {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 13px;
-  color: var(--fg-secondary);
-  line-height: 1.45;
-}
-
-/* Revision note at bottom */
-:where(body.p-now) .revision-note {
-  margin-top: var(--sp-7);
-  padding: var(--sp-4) var(--sp-5);
-  border: 1px dashed var(--rule-default);
-  font-family: var(--font-mono);
-  font-size: var(--fs-mono-m);
-  color: var(--fg-secondary);
-  letter-spacing: var(--tracking-mono);
-  line-height: 1.6;
-  display: flex;
-  gap: var(--sp-4);
-  align-items: baseline;
-  flex-wrap: wrap;
-}
-:where(body.p-now) .revision-note .tag {
-  color: var(--accent);
-  letter-spacing: var(--tracking-caps);
-  text-transform: uppercase;
-  font-size: var(--fs-mono-s);
-}
-:where(body.p-now) .revision-note em { font-family: var(--font-serif); font-style: italic; color: var(--fg-primary); font-size: 15px; }
-
 @media (max-width: 880px) {
-  :where(body.p-now) .clock-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  :where(body.p-now) .clock .time, :where(body.p-now) .clock .city { flex-wrap: wrap; }
-  :where(body.p-now) .clock:nth-child(2) { border-right: 0; }
   :where(body.p-now) .status-panel { grid-template-columns: 1fr; }
   :where(body.p-now) .status-cell { border-right: 0; border-bottom: 1px solid var(--rule-default); }
   :where(body.p-now) .status-cell:last-child { border-bottom: 0; }
   :where(body.p-now) .now-block { grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); }
   :where(body.p-now) .now-block .block-tag { display: flex; gap: var(--sp-3); align-items: baseline; }
   :where(body.p-now) .now-block .block-tag .num { display: inline; margin-bottom: 0; }
-  :where(body.p-now) .toolkit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   :where(body.p-now) .now-items li { grid-template-columns: 20px 1fr; }
   :where(body.p-now) .now-items .tag { grid-column: 1 / -1; justify-self: start; margin-top: var(--sp-2); }
 }

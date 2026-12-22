@@ -20,7 +20,7 @@ pnpm og         # redraw the share images and PNG icons (needs Chrome and Node 2
 | `app/components/site/` | Masthead, nav rail, mobile menu, theme toggle, contact links |
 | `app/components/ui/` | Shared page scaffolding: section, marginalia, dateline, headings, sub-blocks |
 | `app/components/<page>/` | Pieces specific to one page (work entries, papers, GitHub heatmap, homepage chapters …) |
-| `app/composables/` | Theme, reveal stagger, SEO, GitHub fetch, notes filter, scroll loop, scroll-craft engine |
+| `app/composables/` | Theme, reveal stagger, SEO, GitHub fetch, scroll loop, scroll-craft engine |
 | `app/assets/css/field-manual.css` | The design system (tokens, masthead, nav), loaded globally |
 | `app/assets/css/pages/*.css` | Each page's own stylesheet, scoped to that page's body class |
 | `app/vendor/scrollcraft.js` | The scroll-craft engine, unedited |

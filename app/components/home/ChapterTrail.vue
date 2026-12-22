@@ -61,8 +61,8 @@ onMounted(() => {
     <div class="ch__wrap trail__grid">
       <div class="sc-stack reveal-group">
         <h2 class="ch-title"><span class="ch-num">VI</span>Off the trail</h2>
-        <p class="lead">From 2015 to 2019 I guided groups through the hills of Bangladesh. The job was the same on every trail: figure out what the terrain actually is, then write it down for whoever comes next.</p>
-        <p class="lead soft">The hills are still where I go to think. These days the trails wait while I study.</p>
+        <p class="lead">From 2015 to 2019 I guided groups through the hills of Bangladesh, in the four regions listed here.</p>
+        <p class="lead soft">These days the trails wait while I study.</p>
         <p class="onward"><NuxtLink class="ink-link" to="/about/">From the trail to software</NuxtLink></p>
       </div>
       <ul class="hills__places mono reveal-group" aria-label="Where I guided">
