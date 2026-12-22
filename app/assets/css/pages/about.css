@@ -1,0 +1,182 @@
+/* Scoped to body.p-about, generated from the static page. Specificity unchanged via :where(). */
+
+/* ─── § 02 — ABOUT (section-local styles) ─── */
+
+
+/* Sub-block — a labeled chunk within the body column */
+:where(body.p-about) .subblock {
+  position: relative;
+  padding-top: var(--sp-7);
+  margin-top: var(--sp-7);
+  border-top: 1px solid var(--rule-faint);
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: var(--sp-6);
+}
+:where(body.p-about) .subblock:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+
+:where(body.p-about) .subblock .sb-tag {
+  font-family: var(--font-mono); font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps); text-transform: uppercase;
+  color: var(--fg-tertiary);
+  padding-top: 6px; /* align with serif cap height */
+}
+:where(body.p-about) .subblock .sb-tag .sigil { color: var(--accent); }
+:where(body.p-about) .subblock .sb-body { min-width: 0; }
+
+/* Surface Area table — real tabular layout */
+:where(body.p-about) .sa-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-m);
+  color: var(--fg-primary);
+  font-variant-numeric: tabular-nums;
+}
+:where(body.p-about) .sa-table thead th {
+  text-align: left;
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-tertiary);
+  font-weight: var(--fw-regular);
+  padding: var(--sp-3) var(--sp-4) var(--sp-3) 0;
+  border-bottom: 1px solid var(--rule-strong);
+}
+:where(body.p-about) .sa-table tbody td {
+  padding: var(--sp-4) var(--sp-4) var(--sp-4) 0;
+  border-bottom: 1px solid var(--rule-default);
+  vertical-align: top;
+  letter-spacing: var(--tracking-mono);
+  line-height: 1.5;
+}
+:where(body.p-about) .sa-table tbody tr:last-child td { border-bottom: 0; }
+:where(body.p-about) .sa-table .cat {
+  color: var(--accent);
+  font-weight: var(--fw-medium);
+  width: 18%;
+  white-space: nowrap;
+}
+:where(body.p-about) .sa-table .prim { width: 42%; }
+:where(body.p-about) .sa-table .since { width: 12%; color: var(--fg-secondary); white-space: nowrap; }
+:where(body.p-about) .sa-table .notes { color: var(--fg-secondary); font-style: italic; font-family: var(--font-serif); font-size: var(--fs-body-s); }
+
+/* Fieldwork map — editorial feature */
+:where(body.p-about) .fw-wrap {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: var(--sp-7);
+  align-items: start;
+}
+:where(body.p-about) .fw-body .prose {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--fs-body-l);
+  max-width: 54ch;
+  color: var(--fg-primary);
+}
+:where(body.p-about) .fw-body .prose + .prose { margin-top: var(--sp-4); }
+
+/* Region map — an actual typographic figure */
+:where(body.p-about) .fw-figure {
+  border: 1px solid var(--rule-default);
+  padding: var(--sp-5);
+  background: var(--bg-elevated);
+}
+:where(body.p-about) .fw-figure .fig-label {
+  font-family: var(--font-mono); font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps); text-transform: uppercase;
+  color: var(--fg-tertiary);
+  display: flex; justify-content: space-between;
+  margin-bottom: var(--sp-3);
+}
+:where(body.p-about) .fw-figure .fig-label .accent { color: var(--accent); }
+:where(body.p-about) .fw-figure svg { display: block; width: 100%; height: auto; }
+:where(body.p-about) .fw-figure .fig-caption {
+  margin-top: var(--sp-3);
+  font-family: var(--font-serif); font-style: italic;
+  font-size: var(--fs-body-s); color: var(--fg-secondary);
+  line-height: 1.5;
+}
+
+/* Pull-quote style treatment inside duality block */
+:where(body.p-about) .duality-quote {
+  margin-top: var(--sp-5);
+  padding-left: var(--sp-5);
+  border-left: 2px solid var(--accent);
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-style: italic;
+  color: var(--fg-primary);
+  max-width: 48ch;
+  line-height: 1.35;
+}
+:where(body.p-about) .duality-quote .attr {
+  display: block;
+  margin-top: var(--sp-3);
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-tertiary);
+}
+
+/* Mobile — sub-blocks stack, table becomes label/value cards */
+@media (max-width: 880px) {
+  :where(body.p-about) .subblock {
+    grid-template-columns: 1fr;
+    gap: var(--sp-3);
+  }
+  :where(body.p-about) .subblock .sb-tag { padding-top: 0; }
+
+  :where(body.p-about) .sa-table,
+:where(body.p-about) .sa-table thead,
+:where(body.p-about) .sa-table tbody,
+:where(body.p-about) .sa-table tr,
+:where(body.p-about) .sa-table td,
+:where(body.p-about) .sa-table th {
+    display: block;
+  }
+  :where(body.p-about) .sa-table thead { display: none; }
+  :where(body.p-about) .sa-table tbody tr {
+    border-top: 1px solid var(--rule-default);
+    padding: var(--sp-4) 0;
+  }
+  :where(body.p-about) .sa-table tbody tr:first-child { border-top: 1px solid var(--rule-strong); }
+  :where(body.p-about) .sa-table tbody td { border: 0; padding: 2px 0; width: auto !important; }
+  :where(body.p-about) .sa-table tbody td.cat { font-size: var(--fs-mono-m); }
+  :where(body.p-about) .sa-table tbody td::before {
+    content: attr(data-k) "  ";
+    color: var(--fg-tertiary);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-caps);
+    font-size: var(--fs-mono-s);
+    margin-right: var(--sp-2);
+  }
+  :where(body.p-about) .sa-table tbody td.cat::before { display: none; }
+
+  :where(body.p-about) .fw-wrap { grid-template-columns: 1fr; }
+}
+
+/* Fig. 2.1 draws itself: outline first, then each place. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .js :where(body.p-about) .range-map:not(.drawn) :is(.map-outline, .map-place) { visibility: hidden; }
+  :where(body.p-about) .range-map.drawn .map-outline { animation: map-trace--p-about calc(var(--dur-extended) * 2) var(--ease-in-out-draw) 250ms backwards; }
+  :where(body.p-about) .range-map.drawn .map-place { animation: map-fade--p-about var(--dur-deliberate) linear calc(1500ms + var(--i) * 220ms) backwards; }
+  :where(body.p-about) .range-map.drawn .map-place circle {
+    transform-box: fill-box; transform-origin: center;
+    animation: map-pin--p-about var(--dur-extended) var(--ease-out-expo) calc(1500ms + var(--i) * 220ms) backwards;
+  }
+}
+/* The path has pathLength="1", so one dash covers all of it. */
+@keyframes map-trace--p-about { from { stroke-dasharray: 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1; stroke-dashoffset: 0; } }
+@keyframes map-fade--p-about { from { opacity: 0; } }
+@keyframes map-pin--p-about { from { transform: scale(3.5); } }
+
+/* ─── LIGHT MODE — SVG MAP ─── */
+html[data-theme="light"]:where(:has(> body.p-about)) .fw-figure .map-grid-line { stroke: rgba(24, 28, 21, 0.06); }
+html[data-theme="light"]:where(:has(> body.p-about)) .fw-figure .map-outline { stroke: rgba(24, 28, 21, 0.28); }
+html[data-theme="light"]:where(:has(> body.p-about)) .fw-figure .map-labels { fill: #4C5244; }
+html[data-theme="light"]:where(:has(> body.p-about)) .fw-figure .map-compass { fill: #5F6656; }
+html[data-theme="light"]:where(:has(> body.p-about)) .fw-figure .map-compass-line { stroke: rgba(24, 28, 21, 0.4); }

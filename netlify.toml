@@ -1,0 +1,15 @@
+# Static build: every route is prerendered by `nuxt generate`.
+[build]
+  command = "pnpm generate"
+  publish = ".output/public"
+
+# The Colophon page was removed; send old links home.
+[[redirects]]
+  from = "/colophon"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/colophon/*"
+  to = "/"
+  status = 301

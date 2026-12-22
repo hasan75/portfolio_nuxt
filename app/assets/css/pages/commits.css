@@ -1,0 +1,118 @@
+/* Scoped to body.p-commits, generated from the static page. Specificity unchanged via :where(). */
+
+/* ─── § 07 — COMMITS ─── */
+
+:where(body.p-commits) .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--rule-strong); background: var(--bg-elevated); margin-bottom: var(--sp-8); }
+:where(body.p-commits) .stat-cell { padding: var(--sp-5); border-right: 1px solid var(--rule-default); font-family: var(--font-mono); }
+:where(body.p-commits) .stat-cell:last-child { border-right: 0; }
+:where(body.p-commits) .stat-cell .lbl { font-size: var(--fs-mono-s); letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--fg-tertiary); margin-bottom: var(--sp-3); }
+:where(body.p-commits) .stat-cell .val { font-family: var(--font-serif); font-size: 42px; line-height: 1; color: var(--fg-primary); font-variation-settings: "opsz" 42; font-weight: var(--fw-regular); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+:where(body.p-commits) .stat-cell .val .accent { color: var(--accent); }
+:where(body.p-commits) .stat-cell .unit { font-family: var(--font-mono); font-size: 11px; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--fg-secondary); margin-top: var(--sp-2); }
+:where(body.p-commits) .stat-cell .val.loading { color: var(--fg-tertiary); font-size: 24px; font-style: italic; font-family: var(--font-serif); }
+
+/* Heatmap */
+:where(body.p-commits) .heatmap-wrap { border: 1px solid var(--rule-strong); background: var(--bg-elevated); padding: var(--sp-5); margin-bottom: var(--sp-8); }
+:where(body.p-commits) .heatmap-head { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: var(--sp-3); border-bottom: 1px solid var(--rule-default); margin-bottom: var(--sp-4); font-family: var(--font-mono); font-size: var(--fs-mono-s); letter-spacing: var(--tracking-caps); text-transform: uppercase; }
+:where(body.p-commits) .heatmap-head .t { color: var(--fg-primary); }
+:where(body.p-commits) .heatmap-head .sub { color: var(--fg-tertiary); }
+:where(body.p-commits) .heatmap-head .sub .n { color: var(--accent); font-variant-numeric: tabular-nums; }
+:where(body.p-commits) .heat-months { display: flex; gap: 3px; margin-left: 20px; font-size: 10px; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--fg-tertiary); }
+:where(body.p-commits) .heat-grid { display: grid; grid-template-columns: 20px 1fr; gap: 6px; align-items: start; }
+:where(body.p-commits) .day-labels { display: grid; grid-template-rows: repeat(7, 11px); row-gap: 3px; font-size: 9px; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--fg-tertiary); line-height: 11px; }
+:where(body.p-commits) .cells { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, 11px); gap: 3px; }
+:where(body.p-commits) .cell { width: 11px; height: 11px; background: var(--rule-faint); cursor: pointer; transition: transform var(--dur-quick) var(--ease-out-quart); }
+:where(body.p-commits) .cell:hover { transform: scale(1.35); outline: 1px solid var(--accent); }
+:where(body.p-commits) .cell.l0 { background: var(--rule-faint); }
+:where(body.p-commits) .cell.l1 { background: rgba(224, 87, 58,0.22); }
+:where(body.p-commits) .cell.l2 { background: rgba(224, 87, 58,0.45); }
+:where(body.p-commits) .cell.l3 { background: rgba(224, 87, 58,0.70); }
+:where(body.p-commits) .cell.l4 { background: var(--accent); }
+:where(body.p-commits) .heatmap-legend { display: flex; justify-content: flex-end; align-items: center; gap: var(--sp-2); margin-top: var(--sp-4); font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--fg-tertiary); }
+:where(body.p-commits) .heatmap-legend .swatch { width: 11px; height: 11px; display: inline-block; }
+:where(body.p-commits) .hover-readout { font-family: var(--font-mono); font-size: var(--fs-mono-m); color: var(--fg-secondary); letter-spacing: var(--tracking-mono); padding-top: var(--sp-3); border-top: 1px dashed var(--rule-default); margin-top: var(--sp-3); min-height: 22px; }
+:where(body.p-commits) .hover-readout .accent { color: var(--accent); }
+:where(body.p-commits) .hover-readout em { font-family: var(--font-serif); font-style: italic; color: var(--fg-primary); font-size: 15px; }
+
+:where(body.p-commits) .two-col { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--sp-7); margin-bottom: var(--sp-8); }
+
+:where(body.p-commits) .col-head { font-family: var(--font-mono); font-size: var(--fs-mono-s); letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--fg-tertiary); padding-bottom: var(--sp-3); border-bottom: 2px solid var(--rule-strong); margin-bottom: var(--sp-4); display: flex; justify-content: space-between; align-items: baseline; }
+:where(body.p-commits) .col-head .t { color: var(--fg-primary); }
+:where(body.p-commits) .col-head .n { color: var(--accent); font-variant-numeric: tabular-nums; }
+
+:where(body.p-commits) .gitlog { font-family: var(--font-mono); font-size: 13px; line-height: 1.55; letter-spacing: var(--tracking-mono); min-height: 200px; }
+:where(body.p-commits) .commit { padding: var(--sp-3) 0; border-bottom: 1px dashed var(--rule-faint); display: grid; grid-template-columns: 72px 1fr auto; gap: var(--sp-4); align-items: baseline; }
+:where(body.p-commits) .commit:last-child { border-bottom: 0; }
+:where(body.p-commits) .commit a.sha { color: var(--accent); font-variant-numeric: tabular-nums; text-decoration: none; border-bottom: 1px solid transparent; transition: border-color var(--dur-default); }
+:where(body.p-commits) .commit a.sha:hover { border-color: var(--accent); }
+:where(body.p-commits) .commit .msg { color: var(--fg-primary); text-wrap: pretty; overflow: hidden; text-overflow: ellipsis; }
+:where(body.p-commits) .commit .ts { color: var(--fg-tertiary); font-size: 11px; letter-spacing: var(--tracking-caps); text-transform: uppercase; white-space: nowrap; font-variant-numeric: tabular-nums; }
+:where(body.p-commits) .commit .repo-pill { grid-column: 2 / 3; font-size: 10px; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--fg-tertiary); margin-top: 4px; display: flex; gap: var(--sp-2); align-items: baseline; }
+:where(body.p-commits) .commit .repo-pill a { color: var(--fg-secondary); text-decoration: none; border: 1px solid var(--rule-default); padding: 1px 5px; transition: all var(--dur-default); }
+:where(body.p-commits) .commit .repo-pill a:hover { color: var(--accent); border-color: var(--accent); }
+
+:where(body.p-commits) .loader { font-family: var(--font-serif); font-style: italic; color: var(--fg-tertiary); padding: var(--sp-5) 0; font-size: 15px; }
+:where(body.p-commits) .loader .dots::after { content: ""; animation: dots--p-commits 1.2s infinite; }
+@keyframes dots--p-commits { 0% { content: ""; } 33% { content: "."; } 66% { content: ".."; } 100% { content: "..."; } }
+:where(body.p-commits) .err { font-family: var(--font-mono); font-size: var(--fs-mono-m); color: var(--accent); padding: var(--sp-4) 0; }
+:where(body.p-commits) .err em { font-family: var(--font-serif); font-style: italic; color: var(--fg-secondary); }
+
+:where(body.p-commits) .repo-bar { display: grid; grid-template-columns: 160px 1fr 60px; gap: var(--sp-3); align-items: center; padding: var(--sp-3) 0; border-bottom: 1px dashed var(--rule-faint); font-family: var(--font-mono); font-size: var(--fs-mono-m); }
+:where(body.p-commits) .repo-bar:last-child { border-bottom: 0; }
+:where(body.p-commits) .repo-bar .name { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+:where(body.p-commits) .repo-bar .name a { color: var(--fg-primary); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color var(--dur-default); letter-spacing: var(--tracking-mono); }
+:where(body.p-commits) .repo-bar .name a:hover { border-color: var(--accent); color: var(--accent); }
+:where(body.p-commits) .repo-bar .bar { height: 10px; background: var(--rule-faint); position: relative; overflow: hidden; }
+:where(body.p-commits) .repo-bar .bar .fill { position: absolute; inset: 0; width: 0%; background: var(--accent); transform-origin: left; }
+:where(body.p-commits) .repo-bar .count { color: var(--fg-secondary); text-align: right; font-variant-numeric: tabular-nums; letter-spacing: var(--tracking-mono); }
+:where(body.p-commits) .repo-bar .count .accent { color: var(--accent); }
+
+:where(body.p-commits) .private-tile { margin-top: var(--sp-4); padding: var(--sp-5); border: 1px solid var(--rule-default); border-left: 3px solid var(--accent); background: var(--bg-inset); font-family: var(--font-serif); font-size: 15px; line-height: 1.6; color: var(--fg-secondary); }
+:where(body.p-commits) .private-tile .tag { font-family: var(--font-mono); font-size: var(--fs-mono-s); letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--accent); display: block; margin-bottom: var(--sp-3); }
+:where(body.p-commits) .private-tile em { font-style: italic; color: var(--fg-primary); }
+:where(body.p-commits) .private-tile strong { font-weight: var(--fw-semibold); color: var(--fg-primary); }
+:where(body.p-commits) .private-tile .clients { font-family: var(--font-mono); font-size: var(--fs-mono-m); color: var(--fg-primary); letter-spacing: var(--tracking-mono); margin-top: var(--sp-3); padding-top: var(--sp-3); border-top: 1px dashed var(--rule-default); }
+:where(body.p-commits) .private-tile .clients .c { color: var(--accent); }
+
+:where(body.p-commits) .profile-card { display: grid; grid-template-columns: auto 1fr auto; gap: var(--sp-5); align-items: center; padding: var(--sp-4) var(--sp-5); border: 1px solid var(--rule-default); background: var(--bg-elevated); margin-bottom: var(--sp-6); }
+:where(body.p-commits) .profile-card .avatar { width: 56px; height: 56px; border: 1px solid var(--rule-default); background: var(--bg-inset); object-fit: cover; }
+:where(body.p-commits) .profile-card .meta { font-family: var(--font-mono); font-size: var(--fs-mono-m); color: var(--fg-secondary); letter-spacing: var(--tracking-mono); line-height: 1.6; }
+:where(body.p-commits) .profile-card .meta .name { color: var(--fg-primary); font-size: 15px; }
+:where(body.p-commits) .profile-card .meta .handle { color: var(--fg-tertiary); }
+:where(body.p-commits) .profile-card .meta .handle a { color: var(--fg-secondary); text-decoration: none; border-bottom: 1px solid transparent; }
+:where(body.p-commits) .profile-card .meta .handle a:hover { color: var(--accent); border-color: var(--accent); }
+:where(body.p-commits) .profile-card .stats { font-family: var(--font-mono); font-size: var(--fs-mono-s); letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--fg-tertiary); text-align: right; line-height: 1.6; }
+:where(body.p-commits) .profile-card .stats .n { color: var(--accent); font-variant-numeric: tabular-nums; }
+
+/* The heatmap fills week by week over an empty grid; the repo bars grow from zero. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .js :where(body.p-commits) .cells:not(.drawn) .cell:not(.l0) { background: var(--rule-faint); scale: 0.4; }
+  :where(body.p-commits) .cells.drawn .cell:not(.l0) { animation: cell-fill--p-commits var(--dur-deliberate) var(--ease-out-quart) calc(200ms + var(--week) * 26ms) backwards; }
+  .js :where(body.p-commits) .repo-list:not(.drawn) .fill { transform: scaleX(0); }
+  :where(body.p-commits) .repo-list.drawn .fill { animation: bar-grow--p-commits calc(var(--dur-extended) * 1.3) var(--ease-out-expo) calc(200ms + var(--i) * 70ms) backwards; }
+}
+@keyframes cell-fill--p-commits { from { background: var(--rule-faint); scale: 0.4; } }
+@keyframes bar-grow--p-commits { from { transform: scaleX(0); } }
+
+@media (max-width: 980px) {
+  :where(body.p-commits) .stat-row { grid-template-columns: 1fr 1fr; }
+  :where(body.p-commits) .stat-cell { border-right: 0; border-bottom: 1px solid var(--rule-default); }
+  :where(body.p-commits) .stat-cell:nth-child(odd) { border-right: 1px solid var(--rule-default); }
+  :where(body.p-commits) .two-col { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); }
+  :where(body.p-commits) .heat-grid { grid-template-columns: minmax(0, 1fr); }
+  /* Fit all 53 weeks in the available width instead of fixed 11px cells. */
+  :where(body.p-commits) .heat-months { margin-left: 0; gap: 0; font-size: 8px; letter-spacing: 0; }
+  :where(body.p-commits) .heat-months span { width: calc(100% * 4 / 53) !important; }
+  :where(body.p-commits) .cells { grid-template-rows: repeat(7, auto); grid-auto-columns: minmax(0, 1fr); gap: 1px; }
+  :where(body.p-commits) .cells .cell { width: auto; height: auto; aspect-ratio: 1; }
+  :where(body.p-commits) .day-labels { display: none; }
+  :where(body.p-commits) .stat-cell .val { font-size: 32px; }
+  :where(body.p-commits) .commit { grid-template-columns: 60px minmax(0, 1fr); overflow-wrap: anywhere; }
+  :where(body.p-commits) .commit .ts { grid-column: 1 / -1; margin-top: 2px; }
+  :where(body.p-commits) .repo-bar { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  :where(body.p-commits) .profile-card { grid-template-columns: auto 1fr; }
+  :where(body.p-commits) .profile-card .stats { grid-column: 1 / -1; text-align: left; }
+}
+
+/* Error text holds a long URL; let it wrap on phones. */
+:where(body.p-commits) .err { overflow-wrap: anywhere; }

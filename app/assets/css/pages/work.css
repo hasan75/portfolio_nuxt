@@ -1,0 +1,234 @@
+/* Scoped to body.p-work, generated from the static page. Specificity unchanged via :where(). */
+
+/* ─── § 03 — SELECTED WORK ─── */
+
+:where(body.p-work) .work-intro {
+  margin-bottom: var(--sp-8);
+  max-width: 62ch;
+}
+
+/* An entry renders as a full-width horizontal block, like a ledger row. */
+:where(body.p-work) .entry {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-4);
+  padding: var(--sp-7) 0;
+  border-top: 1px solid var(--rule-strong);
+  position: relative;
+  scroll-margin-top: 84px; /* clear the fixed masthead when linked to */
+}
+:where(body.p-work) .entry:last-of-type { border-bottom: 1px solid var(--rule-strong); }
+
+:where(body.p-work) .entry-head {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: baseline;
+  gap: var(--sp-4);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-tertiary);
+}
+:where(body.p-work) .entry-head .num { color: var(--accent); }
+:where(body.p-work) .entry-head .rule { height: 1px; background: var(--rule-default); }
+:where(body.p-work) .entry-head .meta {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: var(--tracking-mono);
+  text-transform: none;
+  display: flex; align-items: baseline; gap: var(--sp-3);
+}
+:where(body.p-work) .entry-head .meta .status {
+  color: var(--fg-primary);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+}
+:where(body.p-work) .entry-head .meta .status.active::before {
+  content: "●";
+  color: var(--accent);
+  margin-right: 4px;
+  font-size: 0.8em;
+}
+:where(body.p-work) .entry-head .meta .status.private { color: var(--accent); }
+:where(body.p-work) .entry-head .meta .status.archived { color: var(--fg-tertiary); }
+
+:where(body.p-work) .entry-title {
+  font-family: var(--font-serif);
+  font-size: var(--fs-display-m);
+  font-weight: var(--fw-regular);
+  line-height: 1.08;
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-primary);
+  font-variation-settings: "opsz" 40;
+  text-wrap: balance;
+  max-width: 24ch;
+  margin-top: var(--sp-2);
+}
+:where(body.p-work) .entry-title .kind {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-secondary);
+  font-weight: var(--fw-regular);
+  margin-bottom: var(--sp-3);
+}
+
+:where(body.p-work) .entry-body {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: var(--sp-8);
+  margin-top: var(--sp-4);
+  align-items: start;
+}
+
+:where(body.p-work) .entry-prose {
+  font-family: var(--font-serif);
+  font-size: var(--fs-body-l);
+  line-height: var(--lh-reading);
+  color: var(--fg-primary);
+  max-width: 54ch;
+  font-variation-settings: "opsz" 18;
+}
+:where(body.p-work) .entry-prose em { font-style: italic; color: var(--fg-secondary); }
+:where(body.p-work) .entry-prose .accent { color: var(--accent); font-style: italic; }
+:where(body.p-work) .entry-prose + .entry-prose { margin-top: var(--sp-4); }
+
+:where(body.p-work) .entry-spec {
+  border-left: 1px solid var(--rule-default);
+  padding-left: var(--sp-5);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-m);
+  color: var(--fg-primary);
+}
+:where(body.p-work) .entry-spec dl { display: grid; grid-template-columns: 1fr; gap: var(--sp-4); }
+:where(body.p-work) .entry-spec dt {
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-tertiary);
+  margin-bottom: var(--sp-1);
+}
+:where(body.p-work) .entry-spec dd {
+  color: var(--fg-primary);
+  letter-spacing: var(--tracking-mono);
+  line-height: 1.45;
+}
+:where(body.p-work) .entry-spec dd .accent { color: var(--accent); }
+:where(body.p-work) .entry-spec dd .muted { color: var(--fg-secondary); }
+
+/* Links row — four columns of small arrow-links */
+:where(body.p-work) .entry-links {
+  margin-top: var(--sp-5);
+  padding-top: var(--sp-4);
+  border-top: 1px dashed var(--rule-default);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-5);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-m);
+  letter-spacing: var(--tracking-mono);
+}
+:where(body.p-work) .entry-links a,
+:where(body.p-work) .entry-links span.disabled {
+  color: var(--fg-primary);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  position: relative;
+  padding-bottom: 2px;
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-size: 0 1px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  transition: background-size var(--dur-deliberate) var(--ease-out-quart), color var(--dur-quick) linear;
+}
+:where(body.p-work) .entry-links a .arr { color: var(--accent); transition: transform var(--dur-default) var(--ease-out-expo); }
+:where(body.p-work) .entry-links a:hover { background-size: 100% 1px; }
+:where(body.p-work) .entry-links a:hover .arr { transform: translateX(3px); }
+:where(body.p-work) .entry-links span.disabled {
+  color: var(--fg-tertiary);
+  cursor: not-allowed;
+  text-decoration: line-through;
+  text-decoration-color: var(--rule-strong);
+  background: none;
+}
+:where(body.p-work) .entry-links span.disabled .arr { color: var(--fg-tertiary); }
+
+/* "Private contract" treatment — a quiet vermilion stripe */
+:where(body.p-work) .entry.private {
+  background: linear-gradient(to right, var(--accent-tint) 0 3px, transparent 3px);
+}
+:where(body.p-work) .entry.private .entry-title .kind { color: var(--accent); }
+
+/* Diff-ish callout for Apple — acts as the "what I can say publicly" breakout */
+:where(body.p-work) .callout-ndas {
+  margin-top: var(--sp-5);
+  padding: var(--sp-4) var(--sp-5);
+  background: var(--bg-inset);
+  border: 1px solid var(--rule-default);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-m);
+  color: var(--fg-secondary);
+  letter-spacing: var(--tracking-mono);
+  line-height: 1.6;
+  max-width: 54ch;
+}
+:where(body.p-work) .callout-ndas .tag {
+  display: inline-block;
+  color: var(--accent);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  margin-right: var(--sp-3);
+  font-size: var(--fs-mono-s);
+}
+:where(body.p-work) .callout-ndas em { font-style: italic; font-family: var(--font-serif); color: var(--fg-primary); font-size: 15px; }
+
+/* Running totals ledger at the bottom */
+:where(body.p-work) .totals {
+  margin-top: var(--sp-9);
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--rule-default);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--sp-6);
+  font-family: var(--font-mono);
+}
+:where(body.p-work) .totals .cell { display: flex; flex-direction: column; gap: var(--sp-2); }
+:where(body.p-work) .totals .k {
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-tertiary);
+}
+:where(body.p-work) .totals .v {
+  font-family: var(--font-serif);
+  font-size: 40px;
+  font-weight: var(--fw-regular);
+  color: var(--fg-primary);
+  line-height: 1;
+  font-variation-settings: "opsz" 40;
+  font-variant-numeric: tabular-nums;
+}
+:where(body.p-work) .totals .v .u {
+  font-size: 13px;
+  font-family: var(--font-mono);
+  color: var(--fg-secondary);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  margin-left: var(--sp-2);
+  vertical-align: 4px;
+}
+
+@media (max-width: 880px) {
+  :where(body.p-work) .entry-head { grid-template-columns: auto 1fr; row-gap: var(--sp-2); }
+  :where(body.p-work) .entry-head .rule { display: none; }
+  :where(body.p-work) .entry-head .meta { grid-column: 1 / -1; font-size: 11px; }
+  :where(body.p-work) .entry-body { grid-template-columns: 1fr; gap: var(--sp-5); }
+  :where(body.p-work) .entry-spec { border-left: 0; border-top: 1px solid var(--rule-default); padding-left: 0; padding-top: var(--sp-4); }
+  :where(body.p-work) .entry-title { font-size: 28px; max-width: none; }
+  :where(body.p-work) .totals { grid-template-columns: repeat(2, 1fr); gap: var(--sp-5); }
+  :where(body.p-work) .totals .v { font-size: 32px; }
+}

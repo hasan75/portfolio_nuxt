@@ -1,0 +1,342 @@
+/* Scoped to body.p-research, generated from the static page. Specificity unchanged via :where(). */
+
+/* ─── § 04 — RESEARCH ─── */
+
+:where(body.p-research) .paper {
+  padding: var(--sp-8) 0;
+  border-top: 1px solid var(--rule-strong);
+  position: relative;
+}
+:where(body.p-research) .paper:last-of-type { border-bottom: 1px solid var(--rule-strong); }
+
+:where(body.p-research) .paper-head {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: var(--sp-4);
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-tertiary);
+  margin-bottom: var(--sp-5);
+}
+:where(body.p-research) .paper-head .num { color: var(--accent); }
+:where(body.p-research) .paper-head .rule { height: 1px; background: var(--rule-default); }
+:where(body.p-research) .paper-head .status {
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+:where(body.p-research) .paper-head .status.pub { color: var(--fg-primary); }
+:where(body.p-research) .paper-head .status.pub::before { content: "●"; color: var(--accent); margin-right: 4px; font-size: 0.8em; }
+:where(body.p-research) .paper-head .status.draft { color: var(--accent); }
+:where(body.p-research) .paper-head .status.draft::before { content: "○"; margin-right: 4px; font-size: 0.8em; }
+
+:where(body.p-research) .paper-title {
+  font-family: var(--font-serif);
+  font-size: 44px;
+  font-weight: var(--fw-regular);
+  line-height: 1.08;
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-primary);
+  font-variation-settings: "opsz" 44;
+  text-wrap: balance;
+  max-width: 26ch;
+  margin-bottom: var(--sp-4);
+}
+
+:where(body.p-research) .paper-authors {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-m);
+  color: var(--fg-primary);
+  letter-spacing: var(--tracking-mono);
+  margin-bottom: var(--sp-2);
+}
+:where(body.p-research) .paper-authors .me {
+  color: var(--accent);
+  font-weight: var(--fw-medium);
+}
+
+:where(body.p-research) .paper-venue {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-secondary);
+  margin-bottom: var(--sp-7);
+}
+:where(body.p-research) .paper-venue .accent { color: var(--accent); }
+
+:where(body.p-research) .paper-body {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: var(--sp-8);
+  align-items: start;
+}
+
+:where(body.p-research) .abstract {
+  font-family: var(--font-serif);
+  font-size: var(--fs-body-l);
+  line-height: 1.6;
+  color: var(--fg-primary);
+  max-width: 64ch;
+  font-variation-settings: "opsz" 18;
+  text-wrap: pretty;
+}
+:where(body.p-research) .abstract::first-letter {
+  font-weight: var(--fw-semibold);
+  font-size: 3.2em;
+  float: left;
+  line-height: 0.85;
+  padding: 6px 8px 0 0;
+  color: var(--fg-primary);
+  font-variation-settings: "opsz" 60;
+}
+:where(body.p-research) .abstract em { font-style: italic; color: var(--fg-secondary); }
+:where(body.p-research) .abstract .accent { color: var(--accent); font-style: italic; }
+:where(body.p-research) .abstract-label {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-tertiary);
+  margin-bottom: var(--sp-3);
+}
+
+:where(body.p-research) .keywords {
+  margin-top: var(--sp-5);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-s);
+  color: var(--fg-secondary);
+  letter-spacing: var(--tracking-mono);
+  line-height: 1.6;
+}
+:where(body.p-research) .keywords .k {
+  display: inline-block;
+  border: 1px solid var(--rule-default);
+  padding: 2px 8px;
+  margin: 0 4px 4px 0;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  color: var(--fg-secondary);
+}
+
+/* Methodology sidebar */
+:where(body.p-research) .method {
+  border-left: 1px solid var(--rule-default);
+  padding-left: var(--sp-5);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-m);
+}
+:where(body.p-research) .method h4 {
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-tertiary);
+  font-weight: var(--fw-regular);
+  margin-bottom: var(--sp-4);
+}
+:where(body.p-research) .method dl { display: grid; gap: var(--sp-4); }
+:where(body.p-research) .method dt {
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-tertiary);
+  margin-bottom: var(--sp-1);
+}
+:where(body.p-research) .method dd {
+  color: var(--fg-primary);
+  letter-spacing: var(--tracking-mono);
+  line-height: 1.45;
+}
+:where(body.p-research) .method dd .accent { color: var(--accent); }
+:where(body.p-research) .method dd .muted { color: var(--fg-secondary); }
+
+/* Figure */
+:where(body.p-research) .fig {
+  grid-column: 1 / -1;
+  margin-top: var(--sp-8);
+  border: 1px solid var(--rule-default);
+  padding: var(--sp-6);
+  background: var(--bg-elevated);
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: var(--sp-6);
+  align-items: start;
+}
+:where(body.p-research) .fig .chart {
+  width: 100%;
+}
+:where(body.p-research) .fig .chart svg { display: block; width: 100%; height: auto; }
+:where(body.p-research) .fig .fig-head {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-s);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-tertiary);
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--sp-4);
+}
+:where(body.p-research) .fig .fig-head .accent { color: var(--accent); }
+:where(body.p-research) .fig .annotations {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--fs-body-s);
+  color: var(--fg-secondary);
+  line-height: 1.5;
+}
+:where(body.p-research) .fig .annotations .callout {
+  display: flex;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-3);
+  align-items: baseline;
+}
+:where(body.p-research) .fig .annotations .callout .marker {
+  color: var(--accent);
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  flex: 0 0 auto;
+}
+:where(body.p-research) .fig figcaption {
+  grid-column: 1 / -1;
+  margin-top: var(--sp-4);
+  padding-top: var(--sp-3);
+  border-top: 1px solid var(--rule-faint);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--fs-body-s);
+  color: var(--fg-secondary);
+}
+
+/* Actions row */
+:where(body.p-research) .paper-actions {
+  margin-top: var(--sp-7);
+  padding-top: var(--sp-4);
+  border-top: 1px dashed var(--rule-default);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-5);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-m);
+}
+:where(body.p-research) .paper-actions a,
+:where(body.p-research) .paper-actions button,
+:where(body.p-research) .paper-actions span.disabled {
+  color: var(--fg-primary);
+  background: transparent;
+  border: 0;
+  font: inherit;
+  letter-spacing: var(--tracking-mono);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  padding: 0 0 2px 0;
+  cursor: pointer;
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-size: 0 1px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  transition: background-size var(--dur-deliberate) var(--ease-out-quart);
+}
+:where(body.p-research) .paper-actions a:hover,
+:where(body.p-research) .paper-actions button:hover { background-size: 100% 1px; }
+:where(body.p-research) .paper-actions a .arr,
+:where(body.p-research) .paper-actions button .arr { color: var(--accent); transition: transform var(--dur-default) var(--ease-out-expo); }
+:where(body.p-research) .paper-actions a:hover .arr { transform: translateX(3px); }
+:where(body.p-research) .paper-actions span.disabled {
+  color: var(--fg-tertiary);
+  cursor: not-allowed;
+  text-decoration: line-through;
+  text-decoration-color: var(--rule-strong);
+  background: none;
+}
+:where(body.p-research) .paper-actions span.disabled .arr { color: var(--fg-tertiary); }
+
+/* BibTeX fold-out */
+:where(body.p-research) .bibtex {
+  margin-top: var(--sp-5);
+  background: var(--bg-inset);
+  border: 1px solid var(--rule-default);
+  padding: var(--sp-4) var(--sp-5);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-m);
+  color: var(--fg-primary);
+  white-space: pre;
+  overflow-x: auto;
+  line-height: 1.55;
+  display: none;
+}
+:where(body.p-research) .bibtex.open { display: block; }
+:where(body.p-research) .bibtex .k { color: var(--accent); }
+
+/* Draft callout — for the second paper */
+:where(body.p-research) .draft-callout {
+  margin-top: var(--sp-5);
+  padding: var(--sp-4) var(--sp-5);
+  background: var(--bg-inset);
+  border: 1px solid var(--rule-default);
+  border-left: 3px solid var(--accent);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-m);
+  color: var(--fg-secondary);
+  letter-spacing: var(--tracking-mono);
+  line-height: 1.6;
+  max-width: 62ch;
+}
+:where(body.p-research) .draft-callout .tag {
+  display: inline-block;
+  color: var(--accent);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  margin-right: var(--sp-3);
+  font-size: var(--fs-mono-s);
+}
+:where(body.p-research) .draft-callout em { font-style: italic; font-family: var(--font-serif); color: var(--fg-primary); font-size: 15px; }
+
+/* IoT system hardware sketch */
+:where(body.p-research) .iot-diagram {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--fg-secondary);
+  letter-spacing: var(--tracking-mono);
+  white-space: pre;
+  padding: var(--sp-4) var(--sp-5);
+  background: var(--bg-inset);
+  border: 1px solid var(--rule-default);
+  overflow-x: auto;
+}
+:where(body.p-research) .iot-diagram .hi { color: var(--accent); }
+:where(body.p-research) .iot-diagram .node { color: var(--fg-primary); }
+
+/* Fig. 4.1 draws itself: a wipe over both curves (the loss curve is dashed, so it cannot use a
+   dash offset) with a marker at its edge. Scoped so print, no JS and reduced motion get it finished. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  :where(body.p-research) .curve-plot { --draw: calc(var(--dur-extended) * 2.5) var(--ease-in-out-draw) 250ms backwards; }
+  .js :where(body.p-research) .curve-plot:not(.drawn) .curves { visibility: hidden; }
+  :where(body.p-research) .curve-plot.drawn .curves { animation: curve-wipe--p-research var(--draw); }
+  :where(body.p-research) .curve-plot.drawn .playhead {
+    animation: curve-sweep--p-research var(--draw), curve-fade--p-research calc(var(--dur-extended) * 2.5) linear 250ms;
+  }
+}
+@keyframes curve-wipe--p-research { from { clip-path: inset(-4px 100% -4px 0); } to { clip-path: inset(-4px 0 -4px 0); } }
+/* 580 = the plot's width in viewBox units */
+@keyframes curve-sweep--p-research { to { transform: translateX(580px); } }
+@keyframes curve-fade--p-research { 0%, 80% { opacity: 0.7; } 100% { opacity: 0; } }
+
+@media (max-width: 880px) {
+  :where(body.p-research) .paper-head { grid-template-columns: auto 1fr; }
+  :where(body.p-research) .paper-head .rule { display: none; }
+  :where(body.p-research) .paper-head .status { grid-column: 1 / -1; }
+  :where(body.p-research) .paper-title { font-size: 30px; max-width: none; }
+  :where(body.p-research) .paper-body { grid-template-columns: minmax(0, 1fr); gap: var(--sp-5); }
+  :where(body.p-research) .method { border-left: 0; border-top: 1px solid var(--rule-default); padding-left: 0; padding-top: var(--sp-4); }
+  :where(body.p-research) .fig { grid-template-columns: minmax(0, 1fr); padding: var(--sp-4); }
+  :where(body.p-research) .fig .chart { min-width: 0; }
+  :where(body.p-research) .fig .chart pre { max-width: 100%; overflow-x: auto; }
+  :where(body.p-research) .fig .fig-head { flex-wrap: wrap; gap: var(--sp-1) var(--sp-4); }
+}
