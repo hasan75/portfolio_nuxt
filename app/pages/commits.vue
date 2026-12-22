@@ -33,7 +33,7 @@ const { status, error, profile, commits, repos, heatmap } = useGithubActivity('h
 
       <div class="body">
 
-        <UiSectionHeading label="Appendix — Commits" id="commits-heading">Public GitHub activity, fetched live. Private client work summarised, not shown.</UiSectionHeading>
+        <UiSectionHeading label="Appendix — Commits" id="commits-heading" :level="1">Public GitHub activity, fetched live. Private client work summarised, not shown.</UiSectionHeading>
 
         <p class="prose reveal" style="max-width:64ch; margin-bottom:var(--sp-6)">
           Everything below this paragraph is pulled from <em>github.com/hasan75</em> when the page loads. Nothing is hardcoded. The public profile does not represent most of the hours I worked before this — most of that time was on <em>private repositories</em> at Apple and AccTech AI, and those will never show here. A separate tile below names them so the gap is honest, not hidden.

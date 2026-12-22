@@ -1,7 +1,8 @@
 <script setup lang="ts">
 const route = useRoute()
 const revised = useLastRevised()
-const section = computed(() => (route.meta.section as string | undefined) ?? '')
+const error = useError()
+const section = computed(() => (route.meta.section as string | undefined) ?? (error.value ? 'Off the map' : ''))
 </script>
 
 <template>

@@ -1,4 +1,5 @@
 import type { EntryLink, MarginBlock, SpecRow } from '#shared/types/content'
+import type { SchemaNode } from '~/utils/schema'
 import { mailAbout } from './contact'
 
 export const RESEARCH_MARGIN: MarginBlock[] = [
@@ -80,3 +81,30 @@ export const PAPERS: Paper[] = [
     ],
   },
 ]
+
+/** schema.org entry for the published paper (04.1). The draft is left out until it is published. */
+export const publishedPaperSchema = (site: string): SchemaNode[] => [{
+  '@type': 'ScholarlyArticle',
+  '@id': `${site}/research/#p-04-1`,
+  'headline': 'Detection and classification of plant diseases in leaves through machine learning',
+  'author': [
+    { '@id': `${site}/#person` },
+    ...['M. A. Hossain', 'I. Hossain', 'S. S. Akhi', 'I. J. Lima'].map(name => ({ '@type': 'Person', name })),
+  ],
+  'datePublished': '2022-12',
+  'pageStart': '1676',
+  'pageEnd': '1683',
+  'inLanguage': 'en',
+  'identifier': { '@type': 'PropertyValue', 'propertyID': 'DOI', 'value': '10.11591/ijeecs.v28.i3.pp1676-1683' },
+  'sameAs': 'https://doi.org/10.11591/ijeecs.v28.i3.pp1676-1683',
+  'isPartOf': {
+    '@type': 'PublicationIssue',
+    'issueNumber': '3',
+    'isPartOf': {
+      '@type': 'PublicationVolume',
+      'volumeNumber': '28',
+      'isPartOf': { '@type': 'Periodical', 'name': 'Indonesian Journal of Electrical Engineering and Computer Science' },
+    },
+  },
+  'mainEntityOfPage': { '@id': `${site}/research/#webpage` },
+}]

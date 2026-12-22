@@ -310,7 +310,7 @@ a.ink:hover, .body p a:hover, .footnote a:hover { background-size: 100% 1px; }
 }
 .section-heading .tag .sigil { color: var(--accent); }
 .section-heading .tag .hair { flex: 1; height: 1px; background: var(--rule-default); max-width: 120px; }
-.section-heading h2 {
+.section-heading :is(h1, h2) {
   font-family: var(--font-serif); font-size: var(--fs-display-m);
   font-weight: var(--fw-regular); letter-spacing: var(--tracking-tight);
   line-height: 1.1; color: var(--fg-primary);
@@ -436,13 +436,13 @@ a.ink:hover, .body p a:hover, .footnote a:hover { background-size: 100% 1px; }
   }
   .marginalia .key { margin-bottom: 0; }
 
-  .section-heading h2 { font-size: 32px; max-width: none; }
+  .section-heading :is(h1, h2) { font-size: 32px; max-width: none; }
   .prose { font-size: var(--fs-body-l); }
   .section-rule[data-end]::after { font-size: 10px; }
 }
 
 @media (max-width: 420px) {
-  .section-heading h2 { font-size: 26px; }
+  .section-heading :is(h1, h2) { font-size: 26px; }
   .masthead-left { font-size: 10px; }
   .masthead-right { font-size: 10px; }
 }
@@ -531,7 +531,7 @@ html[data-theme="light"] {
   background: color-mix(in oklab, var(--bg-page) 86%, transparent);
   -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
 }
-.section-heading h2 {
+.section-heading :is(h1, h2) {
   font-size: clamp(26px, 1.2rem + 2vw, 48px);
   font-weight: 380; letter-spacing: -0.022em;
   font-variation-settings: "opsz" 60;

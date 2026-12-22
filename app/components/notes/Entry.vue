@@ -15,7 +15,7 @@ const tagLabel = computed(() => NOTE_TAGS.find(t => t.tag === props.note.tag)?.l
   >
     <span class="num">§ {{ note.num }}</span>
     <div class="title-col">
-      <h3 v-if="note.to"><NuxtLink :to="note.to" class="note-link"><span v-html="note.title" /></NuxtLink></h3><h3 v-else v-html="note.title" />
+      <h2 v-if="note.to"><NuxtLink :to="note.to" class="note-link"><span v-html="note.title" /></NuxtLink></h2><h2 v-else v-html="note.title" />
       <p class="deck" v-html="note.deck" />
     </div>
     <span class="meta-tag">{{ tagLabel }}</span>

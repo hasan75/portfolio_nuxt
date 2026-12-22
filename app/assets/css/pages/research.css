@@ -129,7 +129,7 @@
   font-family: var(--font-mono);
   font-size: var(--fs-mono-m);
 }
-:where(body.p-research) .method h4 {
+:where(body.p-research) .method h3 {
   font-size: var(--fs-mono-s);
   letter-spacing: var(--tracking-caps);
   text-transform: uppercase;

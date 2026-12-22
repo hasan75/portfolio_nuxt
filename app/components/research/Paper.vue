@@ -17,7 +17,7 @@ const keywordsHtml = computed(() =>
       <span class="status" :class="paper.status.cls">{{ paper.status.label }}</span>
     </div>
 
-    <h3 class="paper-title">{{ paper.title }}</h3>
+    <h2 class="paper-title">{{ paper.title }}</h2>
 
     <div class="paper-authors">
       <span class="me">H. Ahmed</span>{{ paper.authors }}
@@ -40,7 +40,7 @@ const keywordsHtml = computed(() =>
       </div>
 
       <aside class="method">
-        <h4>{{ paper.methodTitle }}</h4>
+        <h3>{{ paper.methodTitle }}</h3>
         <dl>
           <template v-for="row in paper.method" :key="row.dt"><dt>{{ row.dt }}</dt><dd v-html="row.dd" /></template>
         </dl>

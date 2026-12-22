@@ -366,7 +366,7 @@ html[data-theme="light"]:where(:has(> body.p-note)) .code-block .k { color: #7A4
   color: var(--fg-secondary);
   max-width: 64ch;
 }
-:where(body.p-note) .footnotes h4 {
+:where(body.p-note) .footnotes h2 {
   font-family: var(--font-mono);
   font-size: var(--fs-mono-s);
   letter-spacing: var(--tracking-caps);

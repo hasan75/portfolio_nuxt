@@ -1,14 +1,16 @@
 <script setup lang="ts">
-import { PAPERS, RESEARCH_MARGIN } from '~/data/research'
+import { PAPERS, publishedPaperSchema, RESEARCH_MARGIN } from '~/data/research'
 
 definePageMeta({ section: '04 — Research' })
 useHead({ bodyAttrs: { class: 'p-research' } })
 usePageSeo({
   path: '/research/',
+  kind: 'CollectionPage',
   title: 'Research — Hasan Ahmed · Machine Learning & IoT',
   description: 'Research by Hasan Ahmed — machine learning for plant disease detection in leaves, and a smart IoT-based soil quality monitoring system for agriculture.',
   ogTitle: 'Research — Hasan Ahmed',
   ogDescription: 'Machine learning for plant disease detection in leaves, and a smart IoT-based soil quality monitoring system for agriculture.',
+  schema: publishedPaperSchema,
 })
 
 const root = useTemplateRef<HTMLElement>('root')
@@ -28,7 +30,7 @@ const bib = useTemplateRef<{ $el: HTMLElement }>('bib')
 
       <div class="body">
 
-        <UiSectionHeading label="04 — Research" id="s04-heading">Two manuscripts. One published, one being written the long way round.</UiSectionHeading>
+        <UiSectionHeading label="04 — Research" id="s04-heading" :level="1">Two manuscripts. One published, one being written the long way round.</UiSectionHeading>
 
         <p class="prose reveal" style="max-width: 64ch; margin-bottom: var(--sp-7)">
           Research is <em>the other half of the desk.</em> One paper is in print. Another is in the drawer, waiting for the right venue and a spare month. Both sit at the intersection of machine perception and agriculture — the subject most engineers I know have never had to think about, and which much of the world cannot avoid.

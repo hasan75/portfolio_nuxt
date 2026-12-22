@@ -8,6 +8,7 @@ Hasan Ahmed's portfolio, rebuilt as a Nuxt 4 app.
 pnpm install
 pnpm dev        # http://localhost:3000
 pnpm generate   # static site in .output/public (on Netlify: dist)
+pnpm og         # redraw the share images and PNG icons (needs Chrome and Node 24)
 ```
 
 ## Layout
@@ -23,6 +24,9 @@ pnpm generate   # static site in .output/public (on Netlify: dist)
 | `app/assets/css/field-manual.css` | The design system (tokens, masthead, nav), loaded globally |
 | `app/assets/css/pages/*.css` | Each page's own stylesheet, scoped to that page's body class |
 | `app/vendor/scrollcraft.js` | The scroll-craft engine, unedited |
+| `shared/routes.ts` | The list of pages, used for prerendering, the sitemap, breadcrumbs and share images |
+| `server/routes/sitemap.xml.ts` | Builds `/sitemap.xml` during `pnpm generate` |
+| `scripts/og-images.mjs` | Draws `public/og/*.png` (link previews) |
 
 ## How the static site maps across
 
@@ -47,7 +51,7 @@ The code is released under the [MIT License](LICENSE).
 The licence does not cover the personal content, which is © Hasan Ahmed, all rights reserved. Please do not
 reuse it without permission:
 
-- the photos in `public/images/`
+- the photos in `public/images/`, and the portrait in `public/og/home.png`
 - the CV, `public/Hasan_Ahmed_CV.pdf`
 - the written content of the site: the text in `app/data/`, `app/pages/` and `app/components/`
 

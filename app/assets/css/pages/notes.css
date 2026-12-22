@@ -176,7 +176,7 @@
 :where(body.p-notes) .note-entry .title-col {
   min-width: 0;
 }
-:where(body.p-notes) .note-entry h3 {
+:where(body.p-notes) .note-entry h2 {
   font-family: var(--font-serif);
   font-size: 26px;
   font-weight: var(--fw-regular);
@@ -188,9 +188,9 @@
   text-wrap: balance;
   transition: color var(--dur-default) var(--ease-out-quart);
 }
-:where(body.p-notes) .note-entry h3 em { font-style: italic; color: var(--fg-secondary); }
-:where(body.p-notes) .note-entry:hover h3 { color: var(--accent); }
-:where(body.p-notes) .note-entry h3 .draft-mark {
+:where(body.p-notes) .note-entry h2 em { font-style: italic; color: var(--fg-secondary); }
+:where(body.p-notes) .note-entry:hover h2 { color: var(--accent); }
+:where(body.p-notes) .note-entry h2 .draft-mark {
   display: inline-block;
   font-family: var(--font-mono);
   font-size: 10px;
@@ -327,6 +327,6 @@
     display: inline-block;
     margin-right: var(--sp-4);
   }
-  :where(body.p-notes) .note-entry h3 { font-size: 22px; }
+  :where(body.p-notes) .note-entry h2 { font-size: 22px; }
   :where(body.p-notes) .note-entry::after { display: none; }
 }

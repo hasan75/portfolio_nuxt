@@ -1,10 +1,14 @@
 import type { SpecRow } from '#shared/types/content'
+import { NOTES } from './notes'
 
 /** § 06.01 Data fetching in Nuxt 4: everything except the running prose. */
 
+/** This article's entry in the notes index, which holds its dates. */
+export const ARTICLE_NOTE = NOTES.find(n => n.to === '/notes/data-fetching-nuxt-4/')!
+
 export const ARTICLE_META: SpecRow[] = [
-  { dt: 'Published', dd: '2026-04-11' },
-  { dt: 'Revised', dd: '2026-04-14' },
+  { dt: 'Published', dd: ARTICLE_NOTE.date },
+  { dt: 'Revised', dd: ARTICLE_NOTE.revised! },
   { dt: 'Reading time', dd: '<span class="accent">9 min</span>' },
   { dt: 'Words', dd: '1,840' },
   { dt: 'Tag', dd: 'Frontend · Nuxt' },

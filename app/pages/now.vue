@@ -6,7 +6,7 @@ useHead({ bodyAttrs: { class: 'p-now' } })
 usePageSeo({
   path: '/now/',
   title: 'Now — Hasan Ahmed · MSc at DTU',
-  description: 'What Hasan Ahmed is working on right now: Master\'s coursework in Computer Science and Engineering at DTU, Copenhagen, and part-time software engineering at AccTech AI.',
+  description: 'What Hasan Ahmed is doing now: an MSc in Computer Science and Engineering at DTU, and part-time software engineering at AccTech AI.',
   ogTitle: 'Now — Hasan Ahmed',
   ogDescription: 'Master\'s student in Computer Science and Engineering at DTU, Copenhagen, and part-time software engineer at AccTech AI. Open to student jobs, projects, internships and summer roles.',
 })
@@ -24,7 +24,7 @@ useReveal(root)
 
       <div class="body">
 
-        <UiSectionHeading label="05 — Now" id="s05-heading">What I'm working on this quarter — mostly coursework at DTU now. Revised every few months.</UiSectionHeading>
+        <UiSectionHeading label="05 — Now" id="s05-heading" :level="1">What I'm working on this quarter — mostly coursework at DTU now. Revised every few months.</UiSectionHeading>
 
         <NowWorldClocks />
 

@@ -5,6 +5,7 @@ definePageMeta({ section: '06 — Notes' })
 useHead({ bodyAttrs: { class: 'p-notes' } })
 usePageSeo({
   path: '/notes/',
+  kind: 'CollectionPage',
   title: 'Notes — Hasan Ahmed · Technical Writing',
   description: 'Field notes by Hasan Ahmed — technical writing on frontend, backend, and tooling. Covers Vue, Nuxt 4, TypeScript, Node.js, and software architecture.',
   ogTitle: 'Notes — Hasan Ahmed',
@@ -31,7 +32,7 @@ const tagCount = (tag: string) => NOTES.filter(n => n.tag === tag).length
         <div class="toc-head reveal">
           <div class="title-block">
             <div class="kicker">§ 06 — Notes &nbsp;·&nbsp; Volume 01</div>
-            <div class="t">A working log. <em>Short. Specific. Dated.</em></div>
+            <h1 id="s06-heading" class="t">A working log. <em>Short. Specific. Dated.</em></h1>
           </div>
           <div class="counts" aria-label="Summary">
             <div><span class="n" id="hd-total">{{ NOTES.length }}</span> &nbsp;<span class="lbl">Entries</span></div>

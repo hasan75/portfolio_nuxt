@@ -6,7 +6,7 @@ useHead({ bodyAttrs: { class: 'p-education' } })
 usePageSeo({
   path: '/education/',
   title: 'Education — Hasan Ahmed · MSc Computer Science, DTU',
-  description: 'Hasan Ahmed\'s academic background — MSc in Computer Science and Engineering at DTU (Denmark), 2026–2028, and Bachelor of Computer Science and Engineering at IUBAT, Dhaka, 2018–2022, with honours, awards, and academic transcript.',
+  description: 'Hasan Ahmed\'s education: MSc in Computer Science and Engineering at DTU, Denmark (2026–2028), and a Bachelor\'s in the same field at IUBAT, Dhaka.',
   ogTitle: 'Education — Hasan Ahmed',
   ogDescription: 'MSc in Computer Science and Engineering at DTU, Denmark, 2026–2028. Bachelor of Computer Science and Engineering at IUBAT, Dhaka, 2018–2022, with honours and awards.',
 })
@@ -27,7 +27,7 @@ const statValue = (s: EduStat) =>
 
       <div class="body">
 
-        <UiSectionHeading label="07 — Education" id="s07-heading">Currently reading for an MSc in CSE at DTU, Denmark. Before that, four years in CSE at IUBAT, two general scholarships, and a final-year thesis on plant-disease classification.</UiSectionHeading>
+        <UiSectionHeading label="07 — Education" id="s07-heading" :level="1">Currently reading for an MSc in CSE at DTU, Denmark. Before that, four years in CSE at IUBAT, two general scholarships, and a final-year thesis on plant-disease classification.</UiSectionHeading>
 
         <EducationTranscript v-for="t in TRANSCRIPTS" :key="t.site.href" :t="t" />
 
@@ -60,14 +60,14 @@ const statValue = (s: EduStat) =>
             </div>
 
             <div class="coursework">
-              <h4>Fields of study &nbsp;·&nbsp; IUBAT transcript</h4>
+              <h2>Fields of study &nbsp;·&nbsp; IUBAT transcript</h2>
               <ul style="grid-template-columns: unset;">
                 <li v-for="f in FIELDS_OF_STUDY" :key="f" style="grid-template-columns: 1fr;"><span v-html="f" /></li>
               </ul>
             </div>
 
             <div class="coursework">
-              <h4>Credential summary</h4>
+              <h2>Credential summary</h2>
               <ul style="grid-template-columns: unset;">
                 <li v-for="[code, value] in CREDENTIALS" :key="code" style="grid-template-columns: 120px 1fr;"><span class="code">{{ code }}</span><span v-html="value" /></li>
               </ul>

@@ -5,6 +5,7 @@ definePageMeta({ section: '02 — About' })
 useHead({ bodyAttrs: { class: 'p-about' } })
 usePageSeo({
   path: '/about/',
+  kind: 'ProfilePage',
   title: 'About — Hasan Ahmed · Software Engineer',
   description: 'Hasan Ahmed: software engineer at AccTech AI, MSc student at DTU in Copenhagen, published researcher, and once a field guide in the hills of Bangladesh.',
   ogTitle: 'About — Hasan Ahmed',
@@ -24,7 +25,7 @@ useReveal(root)
 
       <div class="body">
 
-        <UiSectionHeading label="02 — About" id="s02-heading">A short biography of someone who refuses to pick a lane.</UiSectionHeading>
+        <UiSectionHeading label="02 — About" id="s02-heading" :level="1">A short biography of someone who refuses to pick a lane.</UiSectionHeading>
 
         <UiSubblock tag='<span class="sigil">§</span> 02.1<br/>Discipline'>
           <p class="prose">

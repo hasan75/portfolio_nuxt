@@ -5,8 +5,9 @@ definePageMeta({ section: '03 — Selected Work' })
 useHead({ bodyAttrs: { class: 'p-work' } })
 usePageSeo({
   path: '/work/',
+  kind: 'CollectionPage',
   title: 'Selected Work — Hasan Ahmed · Software Engineer',
-  description: 'Selected engineering work by Hasan Ahmed — currently part-time at AccTech AI; previously internal Vue/Nuxt platforms at Apple, a framework-agnostic component library, an AI Chat SDK, and full-stack web applications.',
+  description: 'Selected work by software engineer Hasan Ahmed: payroll at AccTech AI, internal Vue and Nuxt platforms at Apple, a component library and an AI chat widget.',
   ogTitle: 'Selected Work — Hasan Ahmed',
   ogDescription: 'Vue/Nuxt platforms at Apple, a framework-agnostic component library, an AI Chat SDK, and full-stack web applications.',
 })
@@ -24,7 +25,7 @@ useReveal(root)
 
       <div class="body">
 
-        <UiSectionHeading label="03 — Selected Work" id="s03-heading">A short inventory of things that shipped, with honest specs.</UiSectionHeading>
+        <UiSectionHeading label="03 — Selected Work" id="s03-heading" :level="1">A short inventory of things that shipped, with honest specs.</UiSectionHeading>
 
         <p class="prose work-intro reveal">
           No cards, no screenshots, no hero shots. The current role comes first; past projects follow in reverse-chronological order with a terse description, a specifications block, and — where contract allows — a link to the source. Entries marked <span style="color:var(--accent); font-family: var(--font-mono); font-size: 0.9em; letter-spacing: var(--tracking-caps); text-transform: uppercase;">Contract / Private</span> are production work under confidentiality; the description documents what can be said publicly.

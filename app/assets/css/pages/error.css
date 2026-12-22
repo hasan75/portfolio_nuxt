@@ -1,0 +1,8 @@
+/* The error page (app/error.vue). Scoped to body.p-error. */
+:where(body.p-error) .error-links {
+  display: flex; flex-wrap: wrap; gap: var(--sp-3) var(--sp-5);
+  margin-top: var(--sp-6);
+  font-family: var(--font-mono); font-size: var(--fs-mono-m);
+}
+:where(body.p-error) .error-links a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
+:where(body.p-error) .error-links a:hover { color: var(--fg-primary); }

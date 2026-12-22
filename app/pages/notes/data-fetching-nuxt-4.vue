@@ -1,15 +1,20 @@
 <script setup lang="ts">
-import { ARTICLE_FOOTNOTES, ARTICLE_META, ARTICLE_SECTIONS, CODE_CURRENT_USER, CODE_INVOICES, V3_V4 } from '~/data/article-data-fetching'
+import { ARTICLE_FOOTNOTES, ARTICLE_META, ARTICLE_NOTE, ARTICLE_SECTIONS, CODE_CURRENT_USER, CODE_INVOICES, V3_V4 } from '~/data/article-data-fetching'
 
 definePageMeta({ section: '06.01 — Data fetching in Nuxt 4' })
 useHead({ bodyAttrs: { class: 'p-note' } })
 usePageSeo({
   path: '/notes/data-fetching-nuxt-4/',
-  type: 'article',
   title: 'Data Fetching in Nuxt 4 — Hasan Ahmed',
   description: 'A deep dive into data fetching in Nuxt 4 — useFetch, useAsyncData, server routes, caching, and how the patterns differ from Nuxt 3. By Hasan Ahmed.',
   ogTitle: 'Data Fetching in Nuxt 4 — Hasan Ahmed',
   ogDescription: 'A deep dive into useFetch, useAsyncData, server routes, caching, and how the patterns differ from Nuxt 3.',
+  article: {
+    headline: 'Data fetching in Nuxt 4: what actually changed, and what didn\'t.',
+    published: ARTICLE_NOTE.date,
+    modified: ARTICLE_NOTE.revised ?? ARTICLE_NOTE.date,
+    section: 'Frontend',
+  },
 })
 
 const root = useTemplateRef<HTMLElement>('root')
@@ -152,7 +157,7 @@ const CODE = 'font-family:var(--font-mono);font-size:0.88em;color:var(--accent);
           </div>
 
             <footer class="footnotes reveal">
-              <h4>Footnotes &amp; references</h4>
+              <h2>Footnotes &amp; references</h2>
               <ol>
                 <li v-for="[num, html] in ARTICLE_FOOTNOTES" :key="num">
                   <span class="num">{{ num }}</span>

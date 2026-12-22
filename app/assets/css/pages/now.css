@@ -128,7 +128,7 @@
 }
 :where(body.p-now) .now-block .block-tag .num { color: var(--accent); display: block; margin-bottom: 4px; font-size: 12px; }
 
-:where(body.p-now) .now-block h3 {
+:where(body.p-now) .now-block h2 {
   font-family: var(--font-serif);
   font-size: 26px;
   font-weight: var(--fw-regular);
@@ -140,7 +140,7 @@
   text-wrap: balance;
   max-width: 30ch;
 }
-:where(body.p-now) .now-block h3 em { font-style: italic; color: var(--fg-secondary); }
+:where(body.p-now) .now-block h2 em { font-style: italic; color: var(--fg-secondary); }
 
 :where(body.p-now) .now-items {
   list-style: none;

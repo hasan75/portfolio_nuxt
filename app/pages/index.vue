@@ -4,31 +4,12 @@ import { EMAIL } from '~/data/contact'
 definePageMeta({ layout: 'home', section: '01 — Opening' })
 
 const BODY_CLASS = 'fm-home p-home'
-const { siteUrl } = useRuntimeConfig().public
-useHead({
-  bodyAttrs: { class: BODY_CLASS },
-  script: [{
-    type: 'application/ld+json',
-    innerHTML: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'Person',
-      'name': 'Hasan Ahmed',
-      'jobTitle': 'Software Engineer',
-      'worksFor': { '@type': 'Organization', 'name': 'AccTech AI' },
-      'affiliation': { '@type': 'CollegeOrUniversity', 'name': 'DTU, Technical University of Denmark', 'url': 'https://www.dtu.dk/' },
-      'alumniOf': { '@type': 'CollegeOrUniversity', 'name': 'IUBAT' },
-      'homeLocation': { '@type': 'Place', 'name': 'Copenhagen, Denmark' },
-      'url': `${siteUrl}/`,
-      'image': `${siteUrl}/images/dp_image.png`,
-      'sameAs': ['https://github.com/hasan75', 'https://www.linkedin.com/in/hasan75/'],
-      'knowsAbout': ['Vue 3', 'Nuxt 4', 'TypeScript', 'Node.js', 'Machine Learning'],
-    }),
-  }],
-})
+useHead({ bodyAttrs: { class: BODY_CLASS } })
 usePageSeo({
   path: '/',
-  title: 'Hasan Ahmed · Software Engineer · Field Manual',
-  description: 'Hasan Ahmed, MSc student in Computer Science & Engineering at DTU and software engineer, with three years on internal tools at Apple. Looking for a student developer job in Copenhagen.',
+  kind: 'ProfilePage',
+  title: 'Hasan Ahmed · Software Engineer in Copenhagen',
+  description: 'Hasan Ahmed is a software engineer and MSc student at DTU, with three years on internal tools at Apple. Looking for a student developer job in Copenhagen.',
   ogTitle: 'Hasan Ahmed · Software Engineer',
   ogDescription: 'MSc student at DTU and software engineer, looking for a student developer job in Copenhagen. Selected work, research and notes.',
 })

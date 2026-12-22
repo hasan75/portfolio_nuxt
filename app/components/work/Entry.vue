@@ -15,10 +15,10 @@ defineProps<{ entry: WorkEntry }>()
       </span>
     </div>
 
-    <h3 class="entry-title">
+    <h2 class="entry-title">
       <span class="kind">{{ entry.kind }}</span>
       <span v-html="entry.title" />
-    </h3>
+    </h2>
 
     <div class="entry-body reveal-group">
       <div class="reveal-group" :class="{ 'entry-prose-group': entry.group }">
